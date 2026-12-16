@@ -1,0 +1,2337 @@
+{
+  "questions": [
+    {
+      "content": {
+        "answer": "5",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "异号相加，比较绝对值：12−7＝5。\n绝对值较大的数是正数，所以结果为5。",
+        "family_id": "P-S01-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "5"
+        },
+        "options": [],
+        "primary_skill": "S01",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S01"
+        ],
+        "stem": "计算：−7＋12＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S01-P01",
+      "reason": "重算有理数运算，核对顺序、符号和参考答案。",
+      "source_hash": "305e9504595fb84e910a8621743778d022548b56582c870a06589a3a11208fb5"
+    },
+    {
+      "content": {
+        "answer": "-5",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "异号相加，先求绝对值之差：11−6＝5。绝对值较大的加数为−11，所以和为−5。",
+        "family_id": "P-S01-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "-5"
+        },
+        "options": [],
+        "primary_skill": "S01",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S01"
+        ],
+        "stem": "计算：6＋(−11)＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S01-P02",
+      "reason": "11−6 是绝对值之差，不是原式的结果；原式的和为−5。",
+      "source_hash": "ead4081616eb01aa51719d9abb357562d1d64ec15d6924c19b11a71e0a36dd75"
+    },
+    {
+      "content": {
+        "answer": "-13",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "减去5相当于加上−5。\n−8＋(−5)＝−13。",
+        "family_id": "P-S01-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "-13"
+        },
+        "options": [],
+        "primary_skill": "S01",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S01"
+        ],
+        "stem": "计算：−8−5＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S01-P03",
+      "reason": "重算有理数运算，核对顺序、符号和参考答案。",
+      "source_hash": "b4c51fa8d9253bf0bf65c232fdb0dee05979c0478a6d89fa6333401e1a67ed0d"
+    },
+    {
+      "content": {
+        "answer": "5",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "减去−9等于加上9。\n−4＋9＝5。",
+        "family_id": "P-S01-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "5"
+        },
+        "options": [],
+        "primary_skill": "S01",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S01"
+        ],
+        "stem": "计算：−4−(−9)＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S01-P04",
+      "reason": "重算有理数运算，核对顺序、符号和参考答案。",
+      "source_hash": "78330e65f34ec570d26d4a3db2cb56f5e1d6a7d2d9048bf46b551b58010e6322"
+    },
+    {
+      "content": {
+        "answer": "-18",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "负数乘正数，积为负。\n3×6＝18，所以结果为−18。",
+        "family_id": "P-S01-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "-18"
+        },
+        "options": [],
+        "primary_skill": "S01",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S01"
+        ],
+        "stem": "计算：(−3)×6＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S01-P05",
+      "reason": "重算有理数运算，核对顺序、符号和参考答案。",
+      "source_hash": "aaf72ac129caeb2c0eb505ccabf79f53bd27f5fbe909361f444fd1bb389915d0"
+    },
+    {
+      "content": {
+        "answer": "20",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "两个负数相乘，积为正。\n5×4＝20。",
+        "family_id": "P-S01-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "20"
+        },
+        "options": [],
+        "primary_skill": "S01",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S01"
+        ],
+        "stem": "计算：(−5)×(−4)＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S01-P06",
+      "reason": "重算有理数运算，核对顺序、符号和参考答案。",
+      "source_hash": "878040cda09028a8c71d550c36854cfa40b8acbbcdac5fd80364c95bd807a113"
+    },
+    {
+      "content": {
+        "answer": "-6",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "正数除以负数，商为负。\n18÷3＝6，所以商为−6。",
+        "family_id": "P-S01-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "-6"
+        },
+        "options": [],
+        "primary_skill": "S01",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S01"
+        ],
+        "stem": "计算：18÷(−3)＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S01-P07",
+      "reason": "重算有理数运算，核对顺序、符号和参考答案。",
+      "source_hash": "740f17f674f0f1ed7b6cc12751760d94ced67e0bc4d7004d63b9590e06ef04d9"
+    },
+    {
+      "content": {
+        "answer": "4",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "同号两数相除，商为正。\n24÷6＝4。",
+        "family_id": "P-S01-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "4"
+        },
+        "options": [],
+        "primary_skill": "S01",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S01"
+        ],
+        "stem": "计算：(−24)÷(−6)＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S01-P08",
+      "reason": "重算有理数运算，核对顺序、符号和参考答案。",
+      "source_hash": "f1575733ae90fdb58b84630570cd3d4c980ad7ca0f9c5f2e0518b4f5fac2224e"
+    },
+    {
+      "content": {
+        "answer": "-14",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "先算乘法：3×(−4)＝−12。\n再相加：−2＋(−12)＝−14。",
+        "family_id": "P-S01-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "-14"
+        },
+        "options": [],
+        "primary_skill": "S01",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S01"
+        ],
+        "stem": "计算：−2＋3×(−4)＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S01-P09",
+      "reason": "重算有理数运算，核对顺序、符号和参考答案。",
+      "source_hash": "acdc837bc5196acb255ad738f657208c1ce785b8f161d92ce64cd443abaaa1f1"
+    },
+    {
+      "content": {
+        "answer": "1",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "先算括号：7−12＝−5。\n再计算：(−5)÷(−5)＝1。",
+        "family_id": "P-S01-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "1"
+        },
+        "options": [],
+        "primary_skill": "S01",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S01"
+        ],
+        "stem": "计算：(7−12)÷(−5)＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S01-P10",
+      "reason": "重算有理数运算，核对顺序、符号和参考答案。",
+      "source_hash": "c85a0e013996e4a490a4c6e92350c83e88f610272558f05f7c291e84c305dbef"
+    },
+    {
+      "content": {
+        "answer": "3*x-6",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "把3分别乘到x和−2上。\n3(x−2)＝3x−6。",
+        "family_id": "P-S02-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "3*x-6"
+        },
+        "options": [],
+        "primary_skill": "S02",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S02",
+          "S01"
+        ],
+        "stem": "去括号并化简：3(x−2)。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S02-P01",
+      "reason": "逐项使用分配律展开，对比标准代数式。",
+      "source_hash": "619809cbd54c28ba38cebcb3c43053177f47add94d736321c55f2a3fdec214bf"
+    },
+    {
+      "content": {
+        "answer": "2*x+10",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "2×x＝2x，2×5＝10。\n结果为2x＋10。",
+        "family_id": "P-S02-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "2*x+10"
+        },
+        "options": [],
+        "primary_skill": "S02",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S02",
+          "S01"
+        ],
+        "stem": "去括号并化简：2(x＋5)。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S02-P02",
+      "reason": "逐项使用分配律展开，对比标准代数式。",
+      "source_hash": "9920af0dbf7c7f92cc72351ddaf19cee75339c52b981916505f9adf4b3cd92a7"
+    },
+    {
+      "content": {
+        "answer": "-2*x+6",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "(−2)×x＝−2x。\n(−2)×(−3)＝6，所以结果为−2x＋6。",
+        "family_id": "P-S02-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "-2*x+6"
+        },
+        "options": [],
+        "primary_skill": "S02",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S02",
+          "S01"
+        ],
+        "stem": "去括号并化简：−2(x−3)。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S02-P03",
+      "reason": "逐项使用分配律展开，对比标准代数式。",
+      "source_hash": "6270e2f02b91803560b217aafa405010da119dc60ce02daf2e05700c23a7ffaa"
+    },
+    {
+      "content": {
+        "answer": "-x-4",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "括号前的负号相当于乘−1。\n(−1)×x＋(−1)×4＝−x−4。",
+        "family_id": "P-S02-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "-x-4"
+        },
+        "options": [],
+        "primary_skill": "S02",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S02",
+          "S01"
+        ],
+        "stem": "去括号并化简：−(x＋4)。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S02-P04",
+      "reason": "逐项使用分配律展开，对比标准代数式。",
+      "source_hash": "21575726a6fa8991d846bb9d91c46d841f716e154c6c5a6279c1bbf9d8116c9e"
+    },
+    {
+      "content": {
+        "answer": "10*x-5",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "5×2x＝10x，5×(−1)＝−5。\n结果为10x−5。",
+        "family_id": "P-S02-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "10*x-5"
+        },
+        "options": [],
+        "primary_skill": "S02",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S02",
+          "S01"
+        ],
+        "stem": "去括号并化简：5(2x−1)。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S02-P05",
+      "reason": "逐项使用分配律展开，对比标准代数式。",
+      "source_hash": "583b52e1ea5d560e0ebe1500d3b285b6b922f56726f2159c8ce7fce05bd98384"
+    },
+    {
+      "content": {
+        "answer": "-6*x-3",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "(−3)×2x＝−6x。\n(−3)×1＝−3，结果为−6x−3。",
+        "family_id": "P-S02-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "-6*x-3"
+        },
+        "options": [],
+        "primary_skill": "S02",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S02",
+          "S01"
+        ],
+        "stem": "去括号并化简：−3(2x＋1)。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S02-P06",
+      "reason": "逐项使用分配律展开，对比标准代数式。",
+      "source_hash": "16da73f38d06f2cce9ab265a52e23245842ca3ec140f99c6436e3c79d7af154b"
+    },
+    {
+      "content": {
+        "answer": "-x+6",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "4−(x−2)＝4−x＋2。\n合并常数后得到−x＋6。",
+        "family_id": "P-S02-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "-x+6"
+        },
+        "options": [],
+        "primary_skill": "S02",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S02",
+          "S01",
+          "S03"
+        ],
+        "stem": "去括号并化简：4−(x−2)。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S02-P07",
+      "reason": "逐项使用分配律展开，对比标准代数式。",
+      "source_hash": "ebb2440546ff412d2da1c0bef3b426bd751deb25119342363c5d10b27b1d0b45"
+    },
+    {
+      "content": {
+        "answer": "-2*x+6",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "2×3−2×x＝6−2x。\n也可写作−2x＋6。",
+        "family_id": "P-S02-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "-2*x+6"
+        },
+        "options": [],
+        "primary_skill": "S02",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S02",
+          "S01"
+        ],
+        "stem": "去括号并化简：2(3−x)。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S02-P08",
+      "reason": "逐项使用分配律展开，对比标准代数式。",
+      "source_hash": "59d7ed14b83e03a15bf221a10f4345a5acb0d17a5c0aba05d5662a04afeaadc7"
+    },
+    {
+      "content": {
+        "answer": "6*x-2",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "−2×1＝−2，(−2)×(−3x)＝6x。\n整理为6x−2。",
+        "family_id": "P-S02-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "6*x-2"
+        },
+        "options": [],
+        "primary_skill": "S02",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S02",
+          "S01"
+        ],
+        "stem": "去括号并化简：−2(1−3x)。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S02-P09",
+      "reason": "逐项使用分配律展开，对比标准代数式。",
+      "source_hash": "65b327cf7a76b868c9d40270ad1f2b3c5788381a53c9489ef27d9cae277ef66f"
+    },
+    {
+      "content": {
+        "answer": "x-2",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "先去括号：3x−2x−2。\n再合并同类项得到x−2。",
+        "family_id": "P-S02-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "x-2"
+        },
+        "options": [],
+        "primary_skill": "S02",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S02",
+          "S01",
+          "S03"
+        ],
+        "stem": "去括号并化简：3x−2(x＋1)。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S02-P10",
+      "reason": "逐项使用分配律展开，对比标准代数式。",
+      "source_hash": "007771ea00fac22698d3d9a277a3f37b090a24907734d8eca1d88c019d210a63"
+    },
+    {
+      "content": {
+        "answer": "8*x",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "同类项的系数相加：3＋5＝8。\n结果为8x。",
+        "family_id": "P-S03-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "8*x"
+        },
+        "options": [],
+        "primary_skill": "S03",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S03",
+          "S01"
+        ],
+        "stem": "合并同类项：3x＋5x。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S03-P01",
+      "reason": "独立合并系数与常数，核对两式等价。",
+      "source_hash": "f2a97e175fbb22536f01498e929ff8f8c2c0f6081270f6b8be9c7ec3a34f10c2"
+    },
+    {
+      "content": {
+        "answer": "5*x",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "系数7−2＝5。\n结果为5x。",
+        "family_id": "P-S03-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "5*x"
+        },
+        "options": [],
+        "primary_skill": "S03",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S03",
+          "S01"
+        ],
+        "stem": "合并同类项：7x−2x。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S03-P02",
+      "reason": "独立合并系数与常数，核对两式等价。",
+      "source_hash": "d0760137e77abf28cf50640686e96ebbc56392dc8443f497c7356f552b3e8cf5"
+    },
+    {
+      "content": {
+        "answer": "-3*x",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "x的系数为1。\n−4＋1＝−3，所以结果为−3x。",
+        "family_id": "P-S03-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "-3*x"
+        },
+        "options": [],
+        "primary_skill": "S03",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S03",
+          "S01"
+        ],
+        "stem": "合并同类项：−4x＋x。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S03-P03",
+      "reason": "独立合并系数与常数，核对两式等价。",
+      "source_hash": "897595dfb745e814587d925c95ced1219452680e9aaf0f3a2591a6f1556d1c86"
+    },
+    {
+      "content": {
+        "answer": "-3*x",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "系数6−9＝−3。\n结果为−3x。",
+        "family_id": "P-S03-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "-3*x"
+        },
+        "options": [],
+        "primary_skill": "S03",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S03",
+          "S01"
+        ],
+        "stem": "合并同类项：6x−9x。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S03-P04",
+      "reason": "独立合并系数与常数，核对两式等价。",
+      "source_hash": "4a203377c29cf2de936d82ea0f9b50c2589577844e9ab057f08a498a72a0069b"
+    },
+    {
+      "content": {
+        "answer": "6*x+2",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "未知数项合并：2x＋4x＝6x。\n常数项合并：3−1＝2。\n结果为6x＋2。",
+        "family_id": "P-S03-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "6*x+2"
+        },
+        "options": [],
+        "primary_skill": "S03",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S03",
+          "S01"
+        ],
+        "stem": "合并同类项：2x＋3＋4x−1。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S03-P05",
+      "reason": "独立合并系数与常数，核对两式等价。",
+      "source_hash": "1b185e2dc632e7fb9de5410d3bab31b37baf266be57a2a5963be8330d0d6c2ee"
+    },
+    {
+      "content": {
+        "answer": "2*x+5",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "5x−3x＝2x。\n−2＋7＝5，所以结果为2x＋5。",
+        "family_id": "P-S03-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "2*x+5"
+        },
+        "options": [],
+        "primary_skill": "S03",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S03",
+          "S01"
+        ],
+        "stem": "合并同类项：5x−2−3x＋7。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S03-P06",
+      "reason": "独立合并系数与常数，核对两式等价。",
+      "source_hash": "3377329b1d9ed548e61e8f89bda2369b69ffe8a6d52faa7581f55382d9eb03fb"
+    },
+    {
+      "content": {
+        "answer": "5*x-5",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "−x＋6x＝5x。\n4−9＝−5，所以结果为5x−5。",
+        "family_id": "P-S03-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "5*x-5"
+        },
+        "options": [],
+        "primary_skill": "S03",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S03",
+          "S01"
+        ],
+        "stem": "合并同类项：−x＋4＋6x−9。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S03-P07",
+      "reason": "独立合并系数与常数，核对两式等价。",
+      "source_hash": "3a0787df6b8c2b845b88d5adc93fa1dbe30e8156308d5f86a7b7350d2e7d49dd"
+    },
+    {
+      "content": {
+        "answer": "5*x",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "3x＋2x＝5x。\n−8＋8＝0，所以结果为5x。",
+        "family_id": "P-S03-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "5*x"
+        },
+        "options": [],
+        "primary_skill": "S03",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S03",
+          "S01"
+        ],
+        "stem": "合并同类项：3x−8＋2x＋8。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S03-P08",
+      "reason": "独立合并系数与常数，核对两式等价。",
+      "source_hash": "bf21924772715ff983020339b37abcc9654b940ae8b7b1fe15e58f1c9c525280"
+    },
+    {
+      "content": {
+        "answer": "2*x",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "0.5＋1.5＝2。\n结果为2x。",
+        "family_id": "P-S03-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "2*x"
+        },
+        "options": [],
+        "primary_skill": "S03",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S03",
+          "S01"
+        ],
+        "stem": "合并同类项：0.5x＋1.5x。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S03-P09",
+      "reason": "独立合并系数与常数，核对两式等价。",
+      "source_hash": "80bfdd4c4a421e6b93f2e2217d0488adef769854d6b4f354edba2c25ccf29585"
+    },
+    {
+      "content": {
+        "answer": "-3",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "7x−7x＝0。\n常数−3仍保留，所以结果为−3。",
+        "family_id": "P-S03-FORWARD",
+        "grading": {
+          "kind": "linear_expression",
+          "require_collected": true,
+          "value": "-3"
+        },
+        "options": [],
+        "primary_skill": "S03",
+        "question_type": "linear_expression",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S03",
+          "S01"
+        ],
+        "stem": "合并同类项：7x−3−7x。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S03-P10",
+      "reason": "独立合并系数与常数，核对两式等价。",
+      "source_hash": "3dd04253be6e74f261e94b96eec48eb10ce1dae97441817faaf2702da1ed9d3f"
+    },
+    {
+      "content": {
+        "answer": "7",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "两边同时减5，得到x＝12−5。\n所以x＝7。",
+        "family_id": "P-S04-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "7"
+        },
+        "options": [],
+        "primary_skill": "S04",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S04",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "stem": "解方程：x＋5＝12，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S04-P01",
+      "reason": "按等式性质重算，并将解代回原方程核对。",
+      "source_hash": "2cd987bbd620d86422cd5ca42ebea85daff7ae9c2db8a0d81dde39ea27fb61e9"
+    },
+    {
+      "content": {
+        "answer": "3",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "两边同时加4，得到x＝−1＋4。\n所以x＝3。",
+        "family_id": "P-S04-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "3"
+        },
+        "options": [],
+        "primary_skill": "S04",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S04",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "stem": "解方程：x−4＝−1，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S04-P02",
+      "reason": "按等式性质重算，并将解代回原方程核对。",
+      "source_hash": "4c13416bde1e28f00754f248e5bf73faf9fb83054f760d04391e4603ea742137"
+    },
+    {
+      "content": {
+        "answer": "-5",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "两边同时减7，得到x＝2−7。\n所以x＝−5。",
+        "family_id": "P-S04-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "-5"
+        },
+        "options": [],
+        "primary_skill": "S04",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S04",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "stem": "解方程：x＋7＝2，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S04-P03",
+      "reason": "按等式性质重算，并将解代回原方程核对。",
+      "source_hash": "d7244df8e179ab3065d1b8fc962d49cf72c4508dc75e52609387c461cbf4a283"
+    },
+    {
+      "content": {
+        "answer": "-4",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "两边同时加6，得到x＝−10＋6。\n所以x＝−4。",
+        "family_id": "P-S04-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "-4"
+        },
+        "options": [],
+        "primary_skill": "S04",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S04",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "stem": "解方程：x−6＝−10，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S04-P04",
+      "reason": "按等式性质重算，并将解代回原方程核对。",
+      "source_hash": "8a44c497ad1fd62ee13e9c76bf94413715c29e70dc333a81ed39f64a86c312bf"
+    },
+    {
+      "content": {
+        "answer": "4",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "两边同时减3，得到2x＝8。\n两边同除以2，得到x＝4。",
+        "family_id": "P-S04-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "4"
+        },
+        "options": [],
+        "primary_skill": "S04",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S04",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "stem": "解方程：2x＋3＝11，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S04-P05",
+      "reason": "按等式性质重算，并将解代回原方程核对。",
+      "source_hash": "17145192b43009822ae1169e6aa81a01acb4add747c6c1fb979b10ef150ad433"
+    },
+    {
+      "content": {
+        "answer": "4",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "两边同时加5，得到3x＝12。\n两边同除以3，得到x＝4。",
+        "family_id": "P-S04-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "4"
+        },
+        "options": [],
+        "primary_skill": "S04",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S04",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "stem": "解方程：3x−5＝7，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S04-P06",
+      "reason": "按等式性质重算，并将解代回原方程核对。",
+      "source_hash": "cf25d04bd8427855861914b2c8c90842f4d9dc76fe4469f7bf9affbe36be1287"
+    },
+    {
+      "content": {
+        "answer": "3",
+        "difficulty": 3,
+        "estimated_minutes": null,
+        "explanation": "两边同时减2x，得到3x＋4＝13。\n两边再减4，得到3x＝9。\n两边除以3，得到x＝3。",
+        "family_id": "P-S04-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "3"
+        },
+        "options": [],
+        "primary_skill": "S04",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S04",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "stem": "解方程：5x＋4＝2x＋13，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S04-P07",
+      "reason": "按等式性质重算，并将解代回原方程核对。",
+      "source_hash": "014c60f6fbaf11370e9b6b68caa2cde0dc58db0754512066ec7f0c9b4a154315"
+    },
+    {
+      "content": {
+        "answer": "4",
+        "difficulty": 3,
+        "estimated_minutes": null,
+        "explanation": "两边同时减x，得到3x−7＝5。\n两边加7，得到3x＝12。\n两边除以3，得到x＝4。",
+        "family_id": "P-S04-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "4"
+        },
+        "options": [],
+        "primary_skill": "S04",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S04",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "stem": "解方程：4x−7＝x＋5，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S04-P08",
+      "reason": "按等式性质重算，并将解代回原方程核对。",
+      "source_hash": "41599733b3521b0e871811d52aaa4624e697f09042459eb46b4844e46289738d"
+    },
+    {
+      "content": {
+        "answer": "-4",
+        "difficulty": 3,
+        "estimated_minutes": null,
+        "explanation": "两边减6，得到−x＝4。\n两边同除以−1，得到x＝−4。",
+        "family_id": "P-S04-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "-4"
+        },
+        "options": [],
+        "primary_skill": "S04",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S04",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "stem": "解方程：−x＋6＝10，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S04-P09",
+      "reason": "按等式性质重算，并将解代回原方程核对。",
+      "source_hash": "d0cfb5559bdf58e83094f6fadabce1b0a1ea1876dea4e6a4fe651018505c5c24"
+    },
+    {
+      "content": {
+        "answer": "-4",
+        "difficulty": 3,
+        "estimated_minutes": null,
+        "explanation": "两边减5x，得到−3x−3＝9。\n两边加3，得到−3x＝12。\n两边同除以−3，得到x＝−4。",
+        "family_id": "P-S04-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "-4"
+        },
+        "options": [],
+        "primary_skill": "S04",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S04",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "stem": "解方程：2x−3＝5x＋9，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S04-P10",
+      "reason": "按等式性质重算，并将解代回原方程核对。",
+      "source_hash": "8f914fa85eeab045ae52c2603b6ad134c050b62b1a0b1ca6b1df6eeb407bbebb"
+    },
+    {
+      "content": {
+        "answer": "4",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "两边同除以3。\nx＝12÷3＝4。",
+        "family_id": "P-S05-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "4"
+        },
+        "options": [],
+        "primary_skill": "S05",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S05",
+          "S01"
+        ],
+        "stem": "把未知数系数化为1：3x＝12，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S05-P01",
+      "reason": "独立除以非零系数、代回核对。",
+      "source_hash": "7a5b37c50daeed1b654c42f32c91610c474f714ae9eea6f491f5ea41caeae77f"
+    },
+    {
+      "content": {
+        "answer": "-5",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "两边同除以−2。\nx＝10÷(−2)＝−5。",
+        "family_id": "P-S05-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "-5"
+        },
+        "options": [],
+        "primary_skill": "S05",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S05",
+          "S01"
+        ],
+        "stem": "把未知数系数化为1：−2x＝10，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S05-P02",
+      "reason": "独立除以非零系数、代回核对。",
+      "source_hash": "ca74f247dd6bd3a987e62f1157c197ed8a05f79c9041a034a61a1ceb52a1279c"
+    },
+    {
+      "content": {
+        "answer": "-3",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "两边同除以5。\nx＝−15÷5＝−3。",
+        "family_id": "P-S05-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "-3"
+        },
+        "options": [],
+        "primary_skill": "S05",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S05",
+          "S01"
+        ],
+        "stem": "把未知数系数化为1：5x＝−15，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S05-P03",
+      "reason": "独立除以非零系数、代回核对。",
+      "source_hash": "3c5f477dd82b13a69c2ea99089ad44cb3be484de50691f28d0e7e8e0190eabcb"
+    },
+    {
+      "content": {
+        "answer": "5",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "两边同除以−4。\nx＝(−20)÷(−4)＝5。",
+        "family_id": "P-S05-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "5"
+        },
+        "options": [],
+        "primary_skill": "S05",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S05",
+          "S01"
+        ],
+        "stem": "把未知数系数化为1：−4x＝−20，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S05-P04",
+      "reason": "独立除以非零系数、代回核对。",
+      "source_hash": "534e3fdf5e8eec50501f1324bfd67d33144fad74d751bceba5cbe9cbce3eab5e"
+    },
+    {
+      "content": {
+        "answer": "6",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "两边同除以1/2，等价于同乘2。\nx＝3×2＝6。",
+        "family_id": "P-S05-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "6"
+        },
+        "options": [],
+        "primary_skill": "S05",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S05",
+          "S01"
+        ],
+        "stem": "把未知数系数化为1：(1/2)x＝3，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S05-P05",
+      "reason": "独立除以非零系数、代回核对。",
+      "source_hash": "a687e781a15511c1173b4de8ea1ecc630e42029475811b97088ecc411ac38863"
+    },
+    {
+      "content": {
+        "answer": "-6",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "两边同时乘3。\nx＝−2×3＝−6。",
+        "family_id": "P-S05-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "-6"
+        },
+        "options": [],
+        "primary_skill": "S05",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S05",
+          "S01"
+        ],
+        "stem": "把未知数系数化为1：x/3＝−2，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S05-P06",
+      "reason": "独立除以非零系数、代回核对。",
+      "source_hash": "de4cf9fc02e3a20672e2145c06a844006e619f915eefe79a5dc3ce6fccb50118"
+    },
+    {
+      "content": {
+        "answer": "6",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "两边同除以3/2，即同乘2/3。\nx＝9×(2/3)＝6。",
+        "family_id": "P-S05-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "6"
+        },
+        "options": [],
+        "primary_skill": "S05",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S05",
+          "S01"
+        ],
+        "stem": "把未知数系数化为1：(3/2)x＝9，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S05-P07",
+      "reason": "独立除以非零系数、代回核对。",
+      "source_hash": "c01a938b920b1743337924c0190180ed5b2c2e71b2d4f9de49142b34fc1d0aa0"
+    },
+    {
+      "content": {
+        "answer": "5",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "两边同除以0.2。\nx＝1÷0.2＝5。",
+        "family_id": "P-S05-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "5"
+        },
+        "options": [],
+        "primary_skill": "S05",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S05",
+          "S01"
+        ],
+        "stem": "把未知数系数化为1：0.2x＝1，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S05-P08",
+      "reason": "独立除以非零系数、代回核对。",
+      "source_hash": "ce58399c37f046d68d4007cf0db186a9e1ddea63ff2c05b9cb39c1db0e24074d"
+    },
+    {
+      "content": {
+        "answer": "-7",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "−x的系数是−1。\n两边同除以−1，得到x＝−7。",
+        "family_id": "P-S05-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "-7"
+        },
+        "options": [],
+        "primary_skill": "S05",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S05",
+          "S01"
+        ],
+        "stem": "把未知数系数化为1：−x＝7，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S05-P09",
+      "reason": "独立除以非零系数、代回核对。",
+      "source_hash": "6fe802690e92b286e9b83032ed6b99c42a5ba74ed50a60155c4c5848a3a4241b"
+    },
+    {
+      "content": {
+        "answer": "0",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "两边同除以非零数7。\nx＝0÷7＝0。",
+        "family_id": "P-S05-FORWARD",
+        "grading": {
+          "kind": "number",
+          "value": "0"
+        },
+        "options": [],
+        "primary_skill": "S05",
+        "question_type": "number",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S05",
+          "S01"
+        ],
+        "stem": "把未知数系数化为1：7x＝0，x＝____。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S05-P10",
+      "reason": "独立除以非零系数、代回核对。",
+      "source_hash": "a1e9a142d20e47d86aa10497f36a7c8d9b9c4117804ba9569e18356cadcd2eab"
+    },
+    {
+      "content": {
+        "answer": "A",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "代入左边：2×3＋1＝7。\n代入右边：7。\n两边相等，所以是解。",
+        "family_id": "P-S06-FORWARD",
+        "grading": {
+          "kind": "choice",
+          "value": "A"
+        },
+        "options": [
+          {
+            "id": "A",
+            "text": "是"
+          },
+          {
+            "id": "B",
+            "text": "不是"
+          }
+        ],
+        "primary_skill": "S06",
+        "question_type": "choice",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S06",
+          "S01"
+        ],
+        "stem": "判断：x＝3是不是方程2x＋1＝7的解？",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S06-P01",
+      "reason": "代入给定数核对方程两边及参考选项。",
+      "source_hash": "9c3e50612d97e4bf4d495eb8af9527a9978de22c15772d03e9f06903fafcb7fb"
+    },
+    {
+      "content": {
+        "answer": "B",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "代入左边：3×(−2)−1＝−7。\n代入右边：5。\n两边不相等，所以不是解。",
+        "family_id": "P-S06-FORWARD",
+        "grading": {
+          "kind": "choice",
+          "value": "B"
+        },
+        "options": [
+          {
+            "id": "A",
+            "text": "是"
+          },
+          {
+            "id": "B",
+            "text": "不是"
+          }
+        ],
+        "primary_skill": "S06",
+        "question_type": "choice",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S06",
+          "S01"
+        ],
+        "stem": "判断：x＝−2是不是方程3x−1＝5的解？",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S06-P02",
+      "reason": "代入给定数核对方程两边及参考选项。",
+      "source_hash": "70c6d68ba60cd69b338e874e1da2fa91b95bd313a0afb3fc2165dc4322209011"
+    },
+    {
+      "content": {
+        "answer": "A",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "代入左边：2×(4−1)＝6。\n代入右边：6。\n两边相等，所以是解。",
+        "family_id": "P-S06-FORWARD",
+        "grading": {
+          "kind": "choice",
+          "value": "A"
+        },
+        "options": [
+          {
+            "id": "A",
+            "text": "是"
+          },
+          {
+            "id": "B",
+            "text": "不是"
+          }
+        ],
+        "primary_skill": "S06",
+        "question_type": "choice",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S06",
+          "S01",
+          "S02"
+        ],
+        "stem": "判断：x＝4是不是方程2(x−1)＝6的解？",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S06-P03",
+      "reason": "代入给定数核对方程两边及参考选项。",
+      "source_hash": "168bb447740d2b865b5c3fd7573fabe080d3a357d1e3e83bcb611f84396a4496"
+    },
+    {
+      "content": {
+        "answer": "B",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "代入左边：−3×1＋2＝−1。\n代入右边：5。\n两边不相等，所以不是解。",
+        "family_id": "P-S06-FORWARD",
+        "grading": {
+          "kind": "choice",
+          "value": "B"
+        },
+        "options": [
+          {
+            "id": "A",
+            "text": "是"
+          },
+          {
+            "id": "B",
+            "text": "不是"
+          }
+        ],
+        "primary_skill": "S06",
+        "question_type": "choice",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S06",
+          "S01"
+        ],
+        "stem": "判断：x＝1是不是方程−3x＋2＝5的解？",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S06-P04",
+      "reason": "代入给定数核对方程两边及参考选项。",
+      "source_hash": "1d9137fd7909085a670abe0663afe6301e222fc1002ae1bee45c9224ca05c112"
+    },
+    {
+      "content": {
+        "answer": "B",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "代入左边：4×2−3＝5。\n代入右边：6。\n两边不相等，所以不是解。",
+        "family_id": "P-S06-FORWARD",
+        "grading": {
+          "kind": "choice",
+          "value": "B"
+        },
+        "options": [
+          {
+            "id": "A",
+            "text": "是"
+          },
+          {
+            "id": "B",
+            "text": "不是"
+          }
+        ],
+        "primary_skill": "S06",
+        "question_type": "choice",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S06",
+          "S01"
+        ],
+        "stem": "判断：x＝2是不是方程4x−3＝6的解？",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S06-P05",
+      "reason": "代入给定数核对方程两边及参考选项。",
+      "source_hash": "2e72a59d70e32f2909e46ac87dfa58de4fb09c14a70efae2012b46ad4c5f605b"
+    },
+    {
+      "content": {
+        "answer": "B",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "代入左边：5×0＋4＝4。\n代入右边：0。\n两边不相等，所以不是解。",
+        "family_id": "P-S06-FORWARD",
+        "grading": {
+          "kind": "choice",
+          "value": "B"
+        },
+        "options": [
+          {
+            "id": "A",
+            "text": "是"
+          },
+          {
+            "id": "B",
+            "text": "不是"
+          }
+        ],
+        "primary_skill": "S06",
+        "question_type": "choice",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S06",
+          "S01"
+        ],
+        "stem": "判断：x＝0是不是方程5x＋4＝0的解？",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S06-P06",
+      "reason": "代入给定数核对方程两边及参考选项。",
+      "source_hash": "18197aab7d81e0b11e076cc780a984037161837f6024a7079ab1ed34ce272e56"
+    },
+    {
+      "content": {
+        "answer": "B",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "代入左边：2×1＋3＝5。\n代入右边：1＋5＝6。\n两边不相等，所以不是解。",
+        "family_id": "P-S06-FORWARD",
+        "grading": {
+          "kind": "choice",
+          "value": "B"
+        },
+        "options": [
+          {
+            "id": "A",
+            "text": "是"
+          },
+          {
+            "id": "B",
+            "text": "不是"
+          }
+        ],
+        "primary_skill": "S06",
+        "question_type": "choice",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S06",
+          "S01"
+        ],
+        "stem": "判断：x＝1是不是方程2x＋3＝x＋5的解？",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S06-P07",
+      "reason": "代入给定数核对方程两边及参考选项。",
+      "source_hash": "c84351ce8f876d1195443a9921b79aa8d2386602c4fd383d212f908e28db59d9"
+    },
+    {
+      "content": {
+        "answer": "A",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "代入左边：4×(1/2)＋1＝3。\n代入右边：3。\n两边相等，所以是解。",
+        "family_id": "P-S06-FORWARD",
+        "grading": {
+          "kind": "choice",
+          "value": "A"
+        },
+        "options": [
+          {
+            "id": "A",
+            "text": "是"
+          },
+          {
+            "id": "B",
+            "text": "不是"
+          }
+        ],
+        "primary_skill": "S06",
+        "question_type": "choice",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S06",
+          "S01"
+        ],
+        "stem": "判断：x＝1/2是不是方程4x＋1＝3的解？",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S06-P08",
+      "reason": "代入给定数核对方程两边及参考选项。",
+      "source_hash": "4e3d326392b63c46475c290bd70ddceac6aeb7e3ff38fac746580db3aaa6086f"
+    },
+    {
+      "content": {
+        "answer": "A",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "代入左边：−((−3)＋2)＝1。\n代入右边：1。\n两边相等，所以是解。",
+        "family_id": "P-S06-FORWARD",
+        "grading": {
+          "kind": "choice",
+          "value": "A"
+        },
+        "options": [
+          {
+            "id": "A",
+            "text": "是"
+          },
+          {
+            "id": "B",
+            "text": "不是"
+          }
+        ],
+        "primary_skill": "S06",
+        "question_type": "choice",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S06",
+          "S01",
+          "S02"
+        ],
+        "stem": "判断：x＝−3是不是方程−(x＋2)＝1的解？",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S06-P09",
+      "reason": "代入给定数核对方程两边及参考选项。",
+      "source_hash": "bed3e5e0f713ceb3a712403ef89c111f4304abecae72d435e8418713f0636f08"
+    },
+    {
+      "content": {
+        "answer": "A",
+        "difficulty": 2,
+        "estimated_minutes": null,
+        "explanation": "代入左边：(−2)×((−2)−3)＝10。\n代入右边：10。\n两边相等，所以是解。",
+        "family_id": "P-S06-FORWARD",
+        "grading": {
+          "kind": "choice",
+          "value": "A"
+        },
+        "options": [
+          {
+            "id": "A",
+            "text": "是"
+          },
+          {
+            "id": "B",
+            "text": "不是"
+          }
+        ],
+        "primary_skill": "S06",
+        "question_type": "choice",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S06",
+          "S01",
+          "S02"
+        ],
+        "stem": "判断：x＝−2是不是方程−2(x−3)＝10的解？",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S06-P10",
+      "reason": "代入给定数核对方程两边及参考选项。",
+      "source_hash": "d3ea2e90d93760bbfe3e4fb7d0ee95e14f0ee948bf30d7baa6501bcf5361ab4f"
+    },
+    {
+      "content": {
+        "answer": "A",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "等式两边同时加4，得 x＝−1＋4。\n计算得 x＝3，所以选择A。",
+        "family_id": "P-S04-FORWARD",
+        "grading": {
+          "kind": "choice",
+          "value": "A"
+        },
+        "options": [
+          {
+            "id": "A",
+            "text": "x＝3"
+          },
+          {
+            "id": "B",
+            "text": "x＝−5"
+          },
+          {
+            "id": "C",
+            "text": "x＝−3"
+          },
+          {
+            "id": "D",
+            "text": "x＝5"
+          }
+        ],
+        "primary_skill": "S04",
+        "question_type": "choice",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S04",
+          "S01",
+          "S03",
+          "S05"
+        ],
+        "stem": "选择题：方程 x−4＝−1 的解是（ ）。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S04-P11",
+      "reason": "按等式性质重算，并将解代回原方程核对。",
+      "source_hash": "577685eb82f6bd8e7d3b2555a7914ecb5b3e67470bd2d8f8d5297a0c2c3ecf8c"
+    },
+    {
+      "content": {
+        "answer": "A",
+        "difficulty": 1,
+        "estimated_minutes": null,
+        "explanation": "等式两边同时除以−2，得 x＝8÷（−2）。\n计算得 x＝−4，所以选择A。",
+        "family_id": "P-S05-FORWARD",
+        "grading": {
+          "kind": "choice",
+          "value": "A"
+        },
+        "options": [
+          {
+            "id": "A",
+            "text": "x＝−4"
+          },
+          {
+            "id": "B",
+            "text": "x＝4"
+          },
+          {
+            "id": "C",
+            "text": "x＝−6"
+          },
+          {
+            "id": "D",
+            "text": "x＝6"
+          }
+        ],
+        "primary_skill": "S05",
+        "question_type": "choice",
+        "rubric": {
+          "criteria": [
+            {
+              "criterion_id": "final",
+              "description": "按参考答案核对整题；答案正确得满分。仅设整题评分点，不自动判过程或推断分步分。",
+              "points": 2
+            }
+          ],
+          "max_score": 2
+        },
+        "skills": [
+          "S05",
+          "S01"
+        ],
+        "stem": "选择题：方程 −2x＝8 的解是（ ）。",
+        "variant_kind": "foundation"
+      },
+      "draft_id": "S05-P11",
+      "reason": "独立除以非零系数、代回核对。",
+      "source_hash": "17d444750bd6e4b64f625d60e63a977b3ea8e814daf79ceb6f351f9c75db13fd"
+    }
+  ],
+  "schema_version": 1,
+  "scope_id": "g7-equations-demo-v1"
+}

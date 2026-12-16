@@ -1,0 +1,435 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "ict-agent-v1"
+    },
+    "agent_id": {
+      "const": "A5"
+    },
+    "task_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "status": {
+      "enum": [
+        "proposed",
+        "needs_input",
+        "needs_human",
+        "blocked",
+        "no_action"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "maxLength": 4000
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 240,
+        "x-ict-reference": true
+      },
+      "maxItems": 256
+    },
+    "uncertainties": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 4000
+      },
+      "maxItems": 256
+    },
+    "missing_inputs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 4000
+      },
+      "maxItems": 256
+    },
+    "human_review_items": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 4000
+      },
+      "maxItems": 256
+    },
+    "result": {
+      "type": "object",
+      "properties": {
+        "reviewed_object_ref": {
+          "anyOf": [
+            {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 240
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "namespace": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 240
+                    },
+                    "question_id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 240
+                    },
+                    "content_hash": {
+                      "type": "string",
+                      "pattern": "^[a-f0-9]{64}$"
+                    }
+                  },
+                  "required": [
+                    "namespace",
+                    "question_id",
+                    "content_hash"
+                  ],
+                  "additionalProperties": false,
+                  "x-ict-reference": true
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "kind": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 240
+                    },
+                    "id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 240
+                    },
+                    "version": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "digest": {
+                      "type": "string",
+                      "pattern": "^[a-f0-9]{64}$"
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "id",
+                    "version",
+                    "digest"
+                  ],
+                  "additionalProperties": false,
+                  "x-ict-reference": true
+                }
+              ],
+              "x-ict-reference": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reviewed_version": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "object_type": {
+          "enum": [
+            "grading",
+            "diagnosis",
+            "paper",
+            "daily_plan",
+            "progress",
+            "teacher_report"
+          ]
+        },
+        "verdict": {
+          "enum": [
+            "pass",
+            "return_for_revision",
+            "needs_human",
+            "insufficient_evidence"
+          ]
+        },
+        "checks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "check_name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "outcome": {
+                "enum": [
+                  "pass",
+                  "fail",
+                  "unknown"
+                ]
+              },
+              "basis_refs": {
+                "type": "array",
+                "items": {
+                  "oneOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 240
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "namespace": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 240
+                        },
+                        "question_id": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 240
+                        },
+                        "content_hash": {
+                          "type": "string",
+                          "pattern": "^[a-f0-9]{64}$"
+                        }
+                      },
+                      "required": [
+                        "namespace",
+                        "question_id",
+                        "content_hash"
+                      ],
+                      "additionalProperties": false,
+                      "x-ict-reference": true
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "kind": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 240
+                        },
+                        "id": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 240
+                        },
+                        "version": {
+                          "type": "integer",
+                          "minimum": 1
+                        },
+                        "digest": {
+                          "type": "string",
+                          "pattern": "^[a-f0-9]{64}$"
+                        }
+                      },
+                      "required": [
+                        "kind",
+                        "id",
+                        "version",
+                        "digest"
+                      ],
+                      "additionalProperties": false,
+                      "x-ict-reference": true
+                    }
+                  ],
+                  "x-ict-reference": true
+                },
+                "maxItems": 256
+              }
+            },
+            "required": [
+              "check_name",
+              "outcome",
+              "basis_refs"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 256
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "location": {
+                "type": "string",
+                "maxLength": 4000
+              },
+              "description": {
+                "type": "string",
+                "maxLength": 4000
+              },
+              "impact": {
+                "type": "string",
+                "maxLength": 4000
+              },
+              "basis_refs": {
+                "type": "array",
+                "items": {
+                  "oneOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 240
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "namespace": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 240
+                        },
+                        "question_id": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 240
+                        },
+                        "content_hash": {
+                          "type": "string",
+                          "pattern": "^[a-f0-9]{64}$"
+                        }
+                      },
+                      "required": [
+                        "namespace",
+                        "question_id",
+                        "content_hash"
+                      ],
+                      "additionalProperties": false,
+                      "x-ict-reference": true
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "kind": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 240
+                        },
+                        "id": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 240
+                        },
+                        "version": {
+                          "type": "integer",
+                          "minimum": 1
+                        },
+                        "digest": {
+                          "type": "string",
+                          "pattern": "^[a-f0-9]{64}$"
+                        }
+                      },
+                      "required": [
+                        "kind",
+                        "id",
+                        "version",
+                        "digest"
+                      ],
+                      "additionalProperties": false,
+                      "x-ict-reference": true
+                    }
+                  ],
+                  "x-ict-reference": true
+                },
+                "maxItems": 256
+              },
+              "target_agent_id": {
+                "enum": [
+                  "A0",
+                  "A1",
+                  "A2",
+                  "A3",
+                  "A4",
+                  "A5",
+                  "A6",
+                  "A7",
+                  "A8"
+                ]
+              },
+              "required_change": {
+                "type": "string",
+                "maxLength": 4000
+              }
+            },
+            "required": [
+              "location",
+              "description",
+              "impact",
+              "basis_refs",
+              "target_agent_id",
+              "required_change"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 256
+        },
+        "release_blockers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 4000
+          },
+          "maxItems": 256
+        },
+        "recheck_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 4000
+          },
+          "maxItems": 256
+        }
+      },
+      "required": [
+        "reviewed_object_ref",
+        "reviewed_version",
+        "object_type",
+        "verdict",
+        "checks",
+        "issues",
+        "release_blockers",
+        "recheck_requirements"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "agent_id",
+    "task_id",
+    "status",
+    "summary",
+    "evidence_refs",
+    "uncertainties",
+    "missing_inputs",
+    "human_review_items",
+    "result"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

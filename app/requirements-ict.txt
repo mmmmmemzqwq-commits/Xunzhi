@@ -1,0 +1,7 @@
+# ICT only; install in the dedicated development/runtime environment.
+jsonschema>=4.18,<5
+cryptography>=43,<50
+# Local-only student import: bounded image decoding, PDF rendering, safe OOXML.
+Pillow>=11,<13
+pypdfium2>=4.30,<6
+defusedxml>=0.7,<1

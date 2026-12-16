@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "enabled": false,
+  "content_mode": "preview",
+  "release_id": null,
+  "curriculum_id": null,
+  "scope_id": "g7-equations-demo-v1",
+  "policy_version": "learning-v1-rule-1",
+  "grade": 7,
+  "skill_ids": ["S01", "S02", "S03", "S04", "S05", "S06"],
+  "max_daily_items": 5,
+  "review_offsets_days": [1, 3, 7],
+  "max_optional_items": 2
+}

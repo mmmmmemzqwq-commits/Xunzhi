@@ -1,0 +1,157 @@
+/* XUNZHI SIGNAL LAB · live portal only. No print or document template rules. */
+@media screen{
+#xz-appearance{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;min-width:44px;margin:0 auto 0 0;padding:4px 10px;font:640 12px/1.2 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--xz-action);background:transparent;border:0;border-radius:8px;cursor:pointer}
+#xz-appearance:hover{background:var(--xz-tint)}
+#xz-appearance .xz-style-icon{width:18px;height:18px;display:grid;place-items:center;border:1.6px solid currentColor;transform:rotate(45deg);border-radius:5px}
+#xz-appearance .xz-style-icon::after{content:"";height:7px;width:7px;border-radius:2px;background:currentColor}
+html[data-xz-design=signal]{
+ --sig-midnight:#0b1633;--sig-rail:#101c38;--sig-edge:#31476d;--sig-ghost:#adc2e2;--sig-phosphor:#85ecff;--sig-white:#f3f8ff;
+ --sig-machine:linear-gradient(112deg,#101c3a 0%,#11204a 42%,#1c3881 76%,#1b3371 100%);--sig-mono:Consolas,"SFMono-Regular",monospace;
+ --sig-display:"Segoe UI Variable Display","Segoe UI","PingFang SC","Microsoft YaHei UI",sans-serif;
+ --sig-grid:linear-gradient(#a1c2ff12 1px,transparent 1px),linear-gradient(90deg,#a1c2ff12 1px,transparent 1px);
+ --sig-array:url("__XZ_SIGNAL_ARRAY__");--sig-orbit:url("__XZ_SIGNAL_ORBIT__");
+ --xz-display:var(--sig-display);--xz-bg:#eef3f9;--xz-paper:#fff;--xz-paper-2:#e9f0fa;--xz-ink:#11213a;--xz-muted:#455873;--xz-line:#c7d3e3;--xz-field:#8d9fb8;
+ --xz-action:#154bd5;--xz-solid:#194ed8;--xz-solid-hover:#103ea9;--xz-tint:#e2ebff;--xz-ruling:#6694eb;
+ --xz-cover:var(--sig-midnight);--xz-cover-ink:var(--sig-white);--xz-cover-soft:#c9dcfa;
+ --xz-control:8px;--xz-card:12px;--xz-shadow:0 3px 12px -8px #254b8852;
+ --xz-frost:#f7fafff5;--sig-dot:#7c93af34;--sig-well:#edf3fb;--ios-radius-field:8px;
+ & body{background-color:var(--xz-bg);background-image:radial-gradient(circle,var(--sig-dot) .85px,transparent 1px);background-size:19px 19px}
+ & :is(.topbar,main,footer){font-family:var(--sig-display)}
+ & .topbar{border-radius:10px;border:1px solid var(--xz-line);padding-inline:12px;box-shadow:0 3px 14px -9px #425e94aa}
+
+ & .topbar .brand-mark{border:0;border-radius:9px;background-color:var(--sig-midnight);box-shadow:none;position:relative;color:transparent;overflow:hidden}
+ & .brand-mark::after{content:"";position:absolute;inset:8px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30' fill='none' stroke-linejoin='round'%3E%3Cpath d='m2 8 13-6 13 6-13 6z' stroke='%2389ecff' stroke-width='2.1'/%3E%3Cpath d='m3 14 12 6 12-6M3 20l12 6 12-6' stroke='%2394b4ff' stroke-width='2.4'/%3E%3C/svg%3E")}
+ & .brand-sub{font-size:10px;letter-spacing:.16em}
+ & .topbar .local-tag{border-radius:4px}
+ & .topbar #xz-appearance{border-left:1px solid var(--xz-line);border-radius:0 7px 7px 0}
+ & #auth-panel .intro,& .xz-cover{border:1px solid var(--sig-edge);border-radius:16px;background-color:var(--sig-midnight);background-image:var(--sig-grid),var(--sig-machine);background-size:29px 29px,29px 29px,cover;color:var(--sig-white);box-shadow:0 14px 30px -21px #0b2248}
+ & #auth-panel .intro{isolation:isolate;overflow:hidden}
+ & #auth-panel .intro::after{z-index:-1;inset:auto -4% 0 auto;width:69%;height:55%;background:var(--sig-orbit) right bottom/contain no-repeat;opacity:1}
+ & #auth-panel .intro::before{content:"XZ   /   ACCESS";inset:18px 22px auto auto;width:auto;height:auto;opacity:.8;background:none;mask-image:none;color:var(--sig-phosphor);font:10px var(--sig-mono);letter-spacing:.15em}
+ & #auth-panel .intro h1{font-family:var(--sig-display);letter-spacing:-.04em}
+ & .auth-card{border-radius:14px;border-top:3px solid var(--xz-action)}
+ & .xz-cover{background-image:var(--sig-array),var(--sig-grid),var(--sig-machine);background-size:53% 96%,32px 32px,32px 32px,cover;background-position:100% 48%,0 0,0 0,0 0;background-repeat:no-repeat,repeat,repeat,no-repeat}
+ & .xz-cover-art{visibility:hidden}
+ & .xz-cover::before{content:none}
+ & .xz-cover::after{inset:auto 22px 14px auto;width:16%;height:3px;background:repeating-linear-gradient(90deg,#aad5ff 0 1px,transparent 1px 6px);opacity:.5}
+ & #practice-root .xz-cover h3{font:760 clamp(2.2rem,4.1vw,3.8rem)/1.1 var(--sig-display);letter-spacing:-.04em}
+ & #practice-root .xz-cover .xz-button-light{color:var(--sig-midnight);background:var(--sig-phosphor);border-color:transparent;border-radius:8px}
+ & .xz-cover .xz-tag{color:var(--sig-phosphor)}
+ & #practice-root .xz-daily.pr-student-hero{border-radius:12px;border-block-start:3px solid var(--xz-action)}
+ & .xz-tool-list{gap:8px;border:0}
+ & #practice-root .xz-tool{padding:12px;border:1px solid var(--xz-line);border-radius:9px;background:var(--xz-paper)}
+ & .xz-tool-icon,& .xz-file-symbol{border-radius:8px}
+}
+/* Directional mastheads are the existing route headings, not fabricated telemetry. */
+html[data-xz-design=signal][data-student-practice=photo] #practice-root>.pr-head,
+html[data-xz-design=signal][data-teacher-workspace] .wf-body>h2{
+ position:relative;isolation:isolate;overflow:hidden;min-width:0;box-sizing:border-box;
+ color:var(--sig-white);border:1px solid var(--sig-edge);border-radius:14px;
+ background-color:var(--sig-midnight);background-image:var(--sig-array),var(--sig-grid),var(--sig-machine);
+ background-size:min(53%,580px) 106%,29px 29px,29px 29px,cover;background-position:right 12px center,0 0,0 0,0 0;background-repeat:no-repeat,repeat,repeat,no-repeat;
+}
+html[data-xz-design=signal][data-student-practice=photo] #practice-root>.pr-head{
+ margin:16px 0 16px;min-height:clamp(175px,15vw,220px);padding:24px clamp(20px,3vw,40px);flex-direction:column;align-items:flex-start;justify-content:center;gap:11px
+}
+html[data-xz-design=signal][data-student-practice=photo] #practice-root>.pr-head h2,
+html[data-xz-design=signal][data-teacher-workspace] .wf-body>h2{
+ font:750 clamp(2rem,3vw,3.1rem)/1.13 var(--sig-display);letter-spacing:-.047em;
+}
+html[data-xz-design=signal][data-student-practice=photo] #practice-root>.pr-head h2{color:var(--sig-white);margin:0}
+html[data-xz-design=signal][data-student-practice=photo] #practice-root>.pr-head::before,
+html[data-xz-design=signal][data-teacher-workspace] .wf-body>h2::before{
+ display:block;color:var(--sig-phosphor);font:600 .69rem/1.3 var(--sig-mono);letter-spacing:.2em
+}
+html[data-xz-design=signal][data-student-practice=photo] #practice-root>.pr-head::before{content:"XZ   /   OPTICAL LAB";content:"XZ   /   OPTICAL LAB" / ""}
+html[data-xz-design=signal][data-student-practice=photo] #practice-root>.pr-head::after{content:"试卷采集  /  逐题校对";content:"试卷采集  /  逐题校对" / "";font:500 .79rem/1.4 var(--sig-display);letter-spacing:.13em;color:#c6d8f3}
+html[data-xz-design=signal][data-teacher-workspace] .wf-body>h2{
+ margin:0 0 14px;min-height:132px;padding:25px 38% 24px 26px;background-image:var(--sig-orbit),var(--sig-grid),var(--sig-machine);font-size:clamp(1.6rem,2.5vw,2.45rem);display:flex;flex-direction:column;justify-content:center;overflow-wrap:anywhere
+}
+html[data-xz-design=signal][data-teacher-workspace] .wf-body>h2::before{content:"XZ   /   FACULTY CONSOLE";content:"XZ   /   FACULTY CONSOLE" / "";margin-bottom:9px}
+html[data-xz-design=signal][data-teacher-workspace] .wf-body{border-radius:14px;border-top:1px solid var(--xz-line)}
+html[data-xz-design=signal] :is(.pr-nav,.wf-nav){--rail-fg:#c3d4ec}
+html[data-xz-design=signal][data-teacher-workspace] .wf-nav,
+html[data-xz-design=signal][data-student-practice] .pr-nav{
+ color:var(--sig-white);background:var(--sig-rail);border:1px solid var(--sig-edge);border-radius:13px;box-shadow:0 10px 30px -16px #162f68a0
+}
+html[data-xz-design=signal] :is(.wf-nav,.pr-nav) button{color:var(--rail-fg);border-radius:7px;background:transparent}
+html[data-xz-design=signal] :is(.wf-nav,.pr-nav) button:hover:not(:disabled){background:#243758;color:white}
+html[data-xz-design=signal] :is(.wf-nav,.pr-nav) :is(button[aria-current=page],.student-nav-more.current,.student-nav-more[aria-expanded=true],.student-nav-class button[aria-current=page]){background:#233e71;color:#b6f4ff;box-shadow:inset 3px 0 var(--sig-phosphor)}
+html[data-xz-design=signal][data-student-practice] .pr-nav .student-nav-class button{color:var(--rail-fg);background:#1b2b4c;border-color:var(--sig-edge)}
+
+html[data-xz-design=signal][data-student-practice] .pr-nav button:focus-visible,html[data-xz-design=signal][data-teacher-workspace] .wf-nav button:focus-visible{outline:2px solid #a2e6ff;outline-offset:1px}
+html[data-xz-design=signal]{
+ & .xz-steps{padding:9px 11px;gap:8px;width:fit-content;max-width:100%;border:1px solid var(--xz-line);border-radius:7px;background:var(--xz-paper)}
+ & .xz-step-number{font:640 .72rem/1.4 var(--sig-mono);border-radius:3px}
+ & .xz-steps [aria-current=step] .xz-step-number{background:var(--xz-solid);color:white;border-color:transparent}
+ & #practice-root .xz-upload.pr-photo-pick{position:relative;padding:clamp(18px,2.4vw,31px);border-radius:12px;border-block-start:3px solid var(--xz-solid)}
+ & .xz-intake-copy{display:grid;grid-template-columns:48px 1fr;align-items:center;gap:0 13px}
+ & #practice-root .xz-intake-copy h3{margin:0;font:720 clamp(1.25rem,2vw,1.9rem)/1.2 var(--sig-display);letter-spacing:-.02em}
+ & .xz-intake-copy>p{grid-column:1/-1;margin-top:13px}
+ & .xz-pick-inline{padding:12px 15px;background:var(--sig-well);border:1px dashed var(--xz-field);border-radius:8px}
+ & #practice-root .xz-upload button,& #practice-root .xz-subtle{border-radius:7px}
+ & .xz-example{background-color:var(--xz-paper);background-image:linear-gradient(125deg,var(--xz-tint),transparent 70%);border:1px solid var(--xz-line);border-radius:12px}
+ & .xz-example::after{height:85px;width:46%;background:repeating-linear-gradient(135deg,transparent 0 4px,var(--xz-ruling) 4px 5px,transparent 5px 10px);opacity:.32;mask-image:linear-gradient(235deg,black,transparent 70%)}
+ & .xz-example .xz-tag{border-radius:4px;padding:4px 8px;background:var(--xz-paper);border:1px solid var(--xz-line)}
+ & #practice-root .xz-example h3{font-family:var(--sig-display);letter-spacing:-.025em}
+ & .xz-source-bed{background-color:#14223a;background-image:radial-gradient(#8caadb4a .9px,transparent 1px);background-size:12px 12px}
+ & :is(.xz-source,.xz-reading,.xz-zoom,.student-join-dialog){border-radius:10px}
+ & .wf-task-row{border-inline-start:3px solid var(--xz-ruling);padding-inline-start:14px}
+ & :is(.wf-body,.pr-body) .pill{border-radius:4px}
+}
+}
+@media screen and (min-width:721px){
+ html[data-xz-design=signal][data-student-practice] .pr-nav::before,html[data-xz-design=signal][data-teacher-workspace] .wf-nav::before{white-space:pre-line;line-height:1.75;color:var(--sig-phosphor);font-family:var(--sig-mono),var(--sig-display);font-size:12px;letter-spacing:.11em;padding:17px 10px 14px;border-bottom:1px solid var(--sig-edge)}
+ html[data-xz-design=signal][data-student-practice] .pr-nav::before{content:"SIGNAL LAB\a 学生工作台"}
+ html[data-xz-design=signal][data-teacher-workspace] .wf-nav::before{content:"SIGNAL LAB\a 教师工作台"}
+ html[data-xz-design=signal] .pr-nav .student-nav-extra,html[data-xz-design=signal] .pr-nav .student-nav-class{border-color:var(--sig-edge)}
+}
+@media screen and (max-width:720px){
+ html[data-xz-design=signal] .topbar{gap:5px;padding-inline:7px}
+ #xz-appearance .xz-style-caption{display:none}
+ html[data-xz-design=signal] .xz-intake-grid{gap:12px}
+ html[data-xz-design=signal][data-student-practice] .pr-nav .student-nav-extra{--rail-fg:var(--xz-ink);background-color:var(--xz-paper)}
+ html[data-xz-design=signal][data-student-practice] .pr-nav .student-nav-extra button[aria-current=page]{background:var(--xz-tint);color:var(--xz-action)}
+ html[data-xz-design=signal][data-student-practice=photo] #practice-root>.pr-head{min-height:132px;margin:12px 0;padding:17px;gap:8px;background-size:48% 95%,24px 24px,24px 24px,cover;background-position:right -6px center,0 0,0 0,0 0}
+ html[data-xz-design=signal][data-student-practice=photo] #practice-root>.pr-head h2{font-size:clamp(1.7rem,6vw,2.25rem)}
+ html[data-xz-design=signal][data-student-practice=photo] #practice-root>.pr-head::before{font-size:.61rem;letter-spacing:.12em}
+ html[data-xz-design=signal][data-student-practice=photo] #practice-root>.pr-head::after{font-size:.71rem;letter-spacing:.03em}
+ html[data-xz-design=signal][data-teacher-workspace] .wf-body>h2{min-height:104px;padding:18px 34% 18px 14px;background-size:40% 90%,24px 24px,24px 24px,cover;background-position:right -10px center,0 0,0 0,0 0;font-size:1.55rem}
+ html[data-xz-design=signal][data-teacher-workspace] .wf-body>h2::before{font-size:.58rem;letter-spacing:.08em}
+ html[data-xz-design=signal] #auth-panel .intro::after{width:40%;height:85%;right:-3%;bottom:2%}
+ html[data-xz-design=signal] #auth-panel .intro::before{display:none}
+ html[data-xz-design=signal] .xz-intake-copy{grid-template-columns:40px 1fr;gap:0 12px}
+ html[data-xz-design=signal] .xz-file-symbol{width:40px;height:40px}
+ html[data-xz-design=signal] .xz-cover{background-size:43% 90%,24px 24px,24px 24px,cover;background-position:right -6px center,0 0,0 0,0 0}
+ html[data-xz-design=signal] #practice-root .xz-cover-copy{max-width:64%}
+}
+@media screen and (max-width:425px){
+ #xz-appearance{padding:2px 6px}
+ html[data-xz-design=signal] #account-bar{min-width:0}
+ html[data-xz-design=signal] #account-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+ html[data-xz-design=signal] #logout{flex:none}
+}
+@media screen and (prefers-color-scheme:dark){
+ html[data-xz-design=signal]{--xz-bg:#0b1323;--xz-paper:#152339;--xz-paper-2:#1b2c46;--xz-ink:#edf5ff;--xz-muted:#b6c7e0;--xz-line:#374b68;--xz-field:#6e82a3;--xz-action:#9ac2ff;--xz-tint:#20395d;--xz-solid:#2558ce;--xz-solid-hover:#244eba;--xz-ruling:#698fda;--xz-frost:#122039f5;--sig-dot:#54709843;--sig-well:#1a2b45}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+ html[data-xz-design=signal] #practice-root>.pr-head,html[data-xz-design=signal][data-teacher-workspace] .wf-body>h2{animation:xz-signal-lock .26s cubic-bezier(.2,.75,.25,1) both}
+ @keyframes xz-signal-lock{from{opacity:.66;transform:translateY(4px)}to{opacity:1;transform:none}}
+}
+@media screen and (forced-colors:active){
+ html[data-xz-design=signal] :is(.pr-nav,.wf-nav,#practice-root>.pr-head,.wf-body>h2,.xz-cover,#auth-panel .intro){border:1px solid CanvasText;background-image:none}
+ #xz-appearance .xz-style-icon::after{background:ButtonText}
+}
+@media print{#xz-appearance{display:none!important}}
+
+@media screen and (max-width:425px){
+ html[data-xz-design=signal] #account-role{white-space:nowrap;flex:none;padding-inline:5px}
+ html[data-xz-design=signal] #account-bar{gap:4px}
+ html[data-xz-design=signal] #logout{padding-inline:5px}
+ html[data-xz-design=signal] #xz-appearance{flex:none}
+}
+@media screen{
+ html[data-xz-design=signal][data-student-practice=photo]:has(.xz-review:not([hidden])) #practice-root>.pr-head{min-height:0;padding:12px 18px;background-size:25% 170%,26px 26px,26px 26px,cover;gap:5px}
+ html[data-xz-design=signal][data-student-practice=photo]:has(.xz-review:not([hidden])) #practice-root>.pr-head h2{font-size:1.5rem}
+ html[data-xz-design=signal][data-student-practice=photo]:has(.xz-review:not([hidden])) #practice-root>.pr-head::after{content:none}
+}

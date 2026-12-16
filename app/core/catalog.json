@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "scope_id": "g7-equations-demo-v1",
+  "curriculum_id": null,
+  "grade": 7,
+  "skills": [
+    {
+      "id": "S01",
+      "title": "有理数运算",
+      "description": "检查加减、负数乘除与运算顺序，是方程求解的前置技能。",
+      "prerequisites": []
+    },
+    {
+      "id": "S02",
+      "title": "去括号",
+      "description": "分配律与括号前负号；特别观察常数项是否漏乘或符号改变。",
+      "prerequisites": [
+        "S01"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "合并同类项",
+      "description": "同类项系数相加；区分未知数项与常数项。",
+      "prerequisites": [
+        "S01"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "等式两边同加减",
+      "description": "在两边进行相同加减操作保持等式；观察未知数项和常数项的整理。",
+      "prerequisites": [
+        "S01",
+        "S03"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "系数化为1",
+      "description": "两边同除以非零系数，含负数系数、分数与小数系数。",
+      "prerequisites": [
+        "S01"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "代入检验",
+      "description": "分别计算方程两边，比较其值；负数代入需要括号。",
+      "prerequisites": [
+        "S01",
+        "S04",
+        "S05"
+      ]
+    }
+  ]
+}

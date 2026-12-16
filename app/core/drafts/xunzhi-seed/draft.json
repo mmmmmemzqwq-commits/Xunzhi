@@ -1,0 +1,3228 @@
+{
+  "catalog": {
+    "curriculum_id": null,
+    "grade": 7,
+    "schema_version": 1,
+    "scope_id": "g7-equations-demo-v1",
+    "skills": [
+      {
+        "description": "检查加减、负数乘除与运算顺序，是方程求解的前置技能。",
+        "id": "S01",
+        "prerequisites": [],
+        "title": "有理数运算"
+      },
+      {
+        "description": "分配律与括号前负号；特别观察常数项是否漏乘或符号改变。",
+        "id": "S02",
+        "prerequisites": [
+          "S01"
+        ],
+        "title": "去括号"
+      },
+      {
+        "description": "同类项系数相加；区分未知数项与常数项。",
+        "id": "S03",
+        "prerequisites": [
+          "S01"
+        ],
+        "title": "合并同类项"
+      },
+      {
+        "description": "在两边进行相同加减操作保持等式；观察未知数项和常数项的整理。",
+        "id": "S04",
+        "prerequisites": [
+          "S01",
+          "S03"
+        ],
+        "title": "等式两边同加减"
+      },
+      {
+        "description": "两边同除以非零系数，含负数系数、分数与小数系数。",
+        "id": "S05",
+        "prerequisites": [
+          "S01"
+        ],
+        "title": "系数化为1"
+      },
+      {
+        "description": "分别计算方程两边，比较其值；负数代入需要括号。",
+        "id": "S06",
+        "prerequisites": [
+          "S01",
+          "S04",
+          "S05"
+        ],
+        "title": "代入检验"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "answer": "5",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S01-P01",
+      "evaluation_only": false,
+      "explanation": "异号相加，比较绝对值：12−7＝5。\n绝对值较大的数是正数，所以结果为5。",
+      "family_id": "P-S01-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "5"
+      },
+      "hints": [
+        "先比较两个加数的绝对值。"
+      ],
+      "instance_id": "seed-S01-P01",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S01",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S01-P01"
+        }
+      ],
+      "stem": "计算：−7＋12＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-5",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S01-P02",
+      "evaluation_only": false,
+      "explanation": "11−6＝5。\n绝对值较大的加数为−11，所以结果为−5。",
+      "family_id": "P-S01-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "-5"
+      },
+      "hints": [
+        "符号由哪个加数决定？"
+      ],
+      "instance_id": "seed-S01-P02",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S01",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S01-P02"
+        }
+      ],
+      "stem": "计算：6＋(−11)＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-13",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S01-P03",
+      "evaluation_only": false,
+      "explanation": "减去5相当于加上−5。\n−8＋(−5)＝−13。",
+      "family_id": "P-S01-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "-13"
+      },
+      "hints": [
+        "先把减法写成加法。"
+      ],
+      "instance_id": "seed-S01-P03",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S01",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S01-P03"
+        }
+      ],
+      "stem": "计算：−8−5＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "5",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S01-P04",
+      "evaluation_only": false,
+      "explanation": "减去−9等于加上9。\n−4＋9＝5。",
+      "family_id": "P-S01-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "5"
+      },
+      "hints": [
+        "减去一个负数，可以改写成什么？"
+      ],
+      "instance_id": "seed-S01-P04",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S01",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S01-P04"
+        }
+      ],
+      "stem": "计算：−4−(−9)＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-18",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S01-P05",
+      "evaluation_only": false,
+      "explanation": "负数乘正数，积为负。\n3×6＝18，所以结果为−18。",
+      "family_id": "P-S01-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "-18"
+      },
+      "hints": [
+        "先判断积的符号。"
+      ],
+      "instance_id": "seed-S01-P05",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S01",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S01-P05"
+        }
+      ],
+      "stem": "计算：(−3)×6＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "20",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S01-P06",
+      "evaluation_only": false,
+      "explanation": "两个负数相乘，积为正。\n5×4＝20。",
+      "family_id": "P-S01-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "20"
+      },
+      "hints": [
+        "两数同号，乘积是什么符号？"
+      ],
+      "instance_id": "seed-S01-P06",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S01",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S01-P06"
+        }
+      ],
+      "stem": "计算：(−5)×(−4)＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-6",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S01-P07",
+      "evaluation_only": false,
+      "explanation": "正数除以负数，商为负。\n18÷3＝6，所以商为−6。",
+      "family_id": "P-S01-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "-6"
+      },
+      "hints": [
+        "先判断商的符号。"
+      ],
+      "instance_id": "seed-S01-P07",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S01",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S01-P07"
+        }
+      ],
+      "stem": "计算：18÷(−3)＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "4",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S01-P08",
+      "evaluation_only": false,
+      "explanation": "同号两数相除，商为正。\n24÷6＝4。",
+      "family_id": "P-S01-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "4"
+      },
+      "hints": [
+        "两个负数相除的结果是什么符号？"
+      ],
+      "instance_id": "seed-S01-P08",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S01",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S01-P08"
+        }
+      ],
+      "stem": "计算：(−24)÷(−6)＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-14",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S01-P09",
+      "evaluation_only": false,
+      "explanation": "先算乘法：3×(−4)＝−12。\n再相加：−2＋(−12)＝−14。",
+      "family_id": "P-S01-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "-14"
+      },
+      "hints": [
+        "先做乘法还是加法？"
+      ],
+      "instance_id": "seed-S01-P09",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S01",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S01-P09"
+        }
+      ],
+      "stem": "计算：−2＋3×(−4)＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "1",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S01-P10",
+      "evaluation_only": false,
+      "explanation": "先算括号：7−12＝−5。\n再计算：(−5)÷(−5)＝1。",
+      "family_id": "P-S01-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "1"
+      },
+      "hints": [
+        "先计算括号内的差。"
+      ],
+      "instance_id": "seed-S01-P10",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S01",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S01-P10"
+        }
+      ],
+      "stem": "计算：(7−12)÷(−5)＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "3*x-6",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S02-P01",
+      "evaluation_only": false,
+      "explanation": "把3分别乘到x和−2上。\n3(x−2)＝3x−6。",
+      "family_id": "P-S02-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "3*x-6"
+      },
+      "hints": [
+        "3需要乘括号里的每一项。"
+      ],
+      "instance_id": "seed-S02-P01",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S02",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S02",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S02-P01"
+        }
+      ],
+      "stem": "去括号并化简：3(x−2)。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "2*x+10",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S02-P02",
+      "evaluation_only": false,
+      "explanation": "2×x＝2x，2×5＝10。\n结果为2x＋10。",
+      "family_id": "P-S02-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "2*x+10"
+      },
+      "hints": [
+        "常数5也要乘2。"
+      ],
+      "instance_id": "seed-S02-P02",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S02",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S02",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S02-P02"
+        }
+      ],
+      "stem": "去括号并化简：2(x＋5)。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-2*x+6",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S02-P03",
+      "evaluation_only": false,
+      "explanation": "(−2)×x＝−2x。\n(−2)×(−3)＝6，所以结果为−2x＋6。",
+      "family_id": "P-S02-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "-2*x+6"
+      },
+      "hints": [
+        "负数乘负数的积是什么符号？"
+      ],
+      "instance_id": "seed-S02-P03",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S02",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S02",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S02-P03"
+        }
+      ],
+      "stem": "去括号并化简：−2(x−3)。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-x-4",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S02-P04",
+      "evaluation_only": false,
+      "explanation": "括号前的负号相当于乘−1。\n(−1)×x＋(−1)×4＝−x−4。",
+      "family_id": "P-S02-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "-x-4"
+      },
+      "hints": [
+        "把括号前的负号看成−1。"
+      ],
+      "instance_id": "seed-S02-P04",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S02",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S02",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S02-P04"
+        }
+      ],
+      "stem": "去括号并化简：−(x＋4)。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "10*x-5",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S02-P05",
+      "evaluation_only": false,
+      "explanation": "5×2x＝10x，5×(−1)＝−5。\n结果为10x−5。",
+      "family_id": "P-S02-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "10*x-5"
+      },
+      "hints": [
+        "分别计算两个乘积。"
+      ],
+      "instance_id": "seed-S02-P05",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S02",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S02",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S02-P05"
+        }
+      ],
+      "stem": "去括号并化简：5(2x−1)。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-6*x-3",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S02-P06",
+      "evaluation_only": false,
+      "explanation": "(−3)×2x＝−6x。\n(−3)×1＝−3，结果为−6x−3。",
+      "family_id": "P-S02-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "-6*x-3"
+      },
+      "hints": [
+        "注意正的常数项乘负系数。"
+      ],
+      "instance_id": "seed-S02-P06",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S02",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S02",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S02-P06"
+        }
+      ],
+      "stem": "去括号并化简：−3(2x＋1)。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-x+6",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S02-P07",
+      "evaluation_only": false,
+      "explanation": "4−(x−2)＝4−x＋2。\n合并常数后得到−x＋6。",
+      "family_id": "P-S02-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "-x+6"
+      },
+      "hints": [
+        "去掉前有负号的括号时，每一项都要变号。"
+      ],
+      "instance_id": "seed-S02-P07",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S02",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S02",
+        "S01",
+        "S03"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S02-P07"
+        }
+      ],
+      "stem": "去括号并化简：4−(x−2)。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-2*x+6",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S02-P08",
+      "evaluation_only": false,
+      "explanation": "2×3−2×x＝6−2x。\n也可写作−2x＋6。",
+      "family_id": "P-S02-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "-2*x+6"
+      },
+      "hints": [
+        "−x也是括号内的一项。"
+      ],
+      "instance_id": "seed-S02-P08",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S02",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S02",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S02-P08"
+        }
+      ],
+      "stem": "去括号并化简：2(3−x)。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "6*x-2",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S02-P09",
+      "evaluation_only": false,
+      "explanation": "−2×1＝−2，(−2)×(−3x)＝6x。\n整理为6x−2。",
+      "family_id": "P-S02-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "6*x-2"
+      },
+      "hints": [
+        "同时保留括号内项与外部系数的符号。"
+      ],
+      "instance_id": "seed-S02-P09",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S02",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S02",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S02-P09"
+        }
+      ],
+      "stem": "去括号并化简：−2(1−3x)。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "x-2",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S02-P10",
+      "evaluation_only": false,
+      "explanation": "先去括号：3x−2x−2。\n再合并同类项得到x−2。",
+      "family_id": "P-S02-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "x-2"
+      },
+      "hints": [
+        "先完成分配，再合并同类项。"
+      ],
+      "instance_id": "seed-S02-P10",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S02",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S02",
+        "S01",
+        "S03"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S02-P10"
+        }
+      ],
+      "stem": "去括号并化简：3x−2(x＋1)。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "8*x",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S03-P01",
+      "evaluation_only": false,
+      "explanation": "同类项的系数相加：3＋5＝8。\n结果为8x。",
+      "family_id": "P-S03-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "8*x"
+      },
+      "hints": [
+        "相加的是系数，x保留。"
+      ],
+      "instance_id": "seed-S03-P01",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S03",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S03",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S03-P01"
+        }
+      ],
+      "stem": "合并同类项：3x＋5x。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "5*x",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S03-P02",
+      "evaluation_only": false,
+      "explanation": "系数7−2＝5。\n结果为5x。",
+      "family_id": "P-S03-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "5*x"
+      },
+      "hints": [
+        "把减法看成加上负系数。"
+      ],
+      "instance_id": "seed-S03-P02",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S03",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S03",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S03-P02"
+        }
+      ],
+      "stem": "合并同类项：7x−2x。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-3*x",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S03-P03",
+      "evaluation_only": false,
+      "explanation": "x的系数为1。\n−4＋1＝−3，所以结果为−3x。",
+      "family_id": "P-S03-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "-3*x"
+      },
+      "hints": [
+        "单独的x系数是多少？"
+      ],
+      "instance_id": "seed-S03-P03",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S03",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S03",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S03-P03"
+        }
+      ],
+      "stem": "合并同类项：−4x＋x。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-3*x",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S03-P04",
+      "evaluation_only": false,
+      "explanation": "系数6−9＝−3。\n结果为−3x。",
+      "family_id": "P-S03-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "-3*x"
+      },
+      "hints": [
+        "系数相减也可能得到负数。"
+      ],
+      "instance_id": "seed-S03-P04",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S03",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S03",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S03-P04"
+        }
+      ],
+      "stem": "合并同类项：6x−9x。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "6*x+2",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S03-P05",
+      "evaluation_only": false,
+      "explanation": "未知数项合并：2x＋4x＝6x。\n常数项合并：3−1＝2。\n结果为6x＋2。",
+      "family_id": "P-S03-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "6*x+2"
+      },
+      "hints": [
+        "先分开未知数项与常数项。"
+      ],
+      "instance_id": "seed-S03-P05",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S03",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S03",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S03-P05"
+        }
+      ],
+      "stem": "合并同类项：2x＋3＋4x−1。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "2*x+5",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S03-P06",
+      "evaluation_only": false,
+      "explanation": "5x−3x＝2x。\n−2＋7＝5，所以结果为2x＋5。",
+      "family_id": "P-S03-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "2*x+5"
+      },
+      "hints": [
+        "每一项的符号要跟着该项。"
+      ],
+      "instance_id": "seed-S03-P06",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S03",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S03",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S03-P06"
+        }
+      ],
+      "stem": "合并同类项：5x−2−3x＋7。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "5*x-5",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S03-P07",
+      "evaluation_only": false,
+      "explanation": "−x＋6x＝5x。\n4−9＝−5，所以结果为5x−5。",
+      "family_id": "P-S03-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "5*x-5"
+      },
+      "hints": [
+        "−x的系数为−1。"
+      ],
+      "instance_id": "seed-S03-P07",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S03",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S03",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S03-P07"
+        }
+      ],
+      "stem": "合并同类项：−x＋4＋6x−9。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "5*x",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S03-P08",
+      "evaluation_only": false,
+      "explanation": "3x＋2x＝5x。\n−8＋8＝0，所以结果为5x。",
+      "family_id": "P-S03-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "5*x"
+      },
+      "hints": [
+        "相反数相加等于零。"
+      ],
+      "instance_id": "seed-S03-P08",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S03",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S03",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S03-P08"
+        }
+      ],
+      "stem": "合并同类项：3x−8＋2x＋8。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "2*x",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S03-P09",
+      "evaluation_only": false,
+      "explanation": "0.5＋1.5＝2。\n结果为2x。",
+      "family_id": "P-S03-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "2*x"
+      },
+      "hints": [
+        "小数系数同样可以相加。"
+      ],
+      "instance_id": "seed-S03-P09",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S03",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S03",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S03-P09"
+        }
+      ],
+      "stem": "合并同类项：0.5x＋1.5x。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-3",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S03-P10",
+      "evaluation_only": false,
+      "explanation": "7x−7x＝0。\n常数−3仍保留，所以结果为−3。",
+      "family_id": "P-S03-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "linear_expression",
+        "require_collected": true,
+        "value": "-3"
+      },
+      "hints": [
+        "未知数项消去后，常数项还在。"
+      ],
+      "instance_id": "seed-S03-P10",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S03",
+      "question_type": "linear_expression",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S03",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S03-P10"
+        }
+      ],
+      "stem": "合并同类项：7x−3−7x。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "7",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S04-P01",
+      "evaluation_only": false,
+      "explanation": "两边同时减5，得到x＝12−5。\n所以x＝7。",
+      "family_id": "P-S04-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "7"
+      },
+      "hints": [
+        "整理某一项时，说明等式两边同时进行了什么操作。"
+      ],
+      "instance_id": "seed-S04-P01",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S04",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S04",
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S04-P01"
+        }
+      ],
+      "stem": "解方程：x＋5＝12，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "3",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S04-P02",
+      "evaluation_only": false,
+      "explanation": "两边同时加4，得到x＝−1＋4。\n所以x＝3。",
+      "family_id": "P-S04-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "3"
+      },
+      "hints": [
+        "整理某一项时，说明等式两边同时进行了什么操作。"
+      ],
+      "instance_id": "seed-S04-P02",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S04",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S04",
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S04-P02"
+        }
+      ],
+      "stem": "解方程：x−4＝−1，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-5",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S04-P03",
+      "evaluation_only": false,
+      "explanation": "两边同时减7，得到x＝2−7。\n所以x＝−5。",
+      "family_id": "P-S04-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "-5"
+      },
+      "hints": [
+        "整理某一项时，说明等式两边同时进行了什么操作。"
+      ],
+      "instance_id": "seed-S04-P03",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S04",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S04",
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S04-P03"
+        }
+      ],
+      "stem": "解方程：x＋7＝2，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-4",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S04-P04",
+      "evaluation_only": false,
+      "explanation": "两边同时加6，得到x＝−10＋6。\n所以x＝−4。",
+      "family_id": "P-S04-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "-4"
+      },
+      "hints": [
+        "整理某一项时，说明等式两边同时进行了什么操作。"
+      ],
+      "instance_id": "seed-S04-P04",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S04",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S04",
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S04-P04"
+        }
+      ],
+      "stem": "解方程：x−6＝−10，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "4",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S04-P05",
+      "evaluation_only": false,
+      "explanation": "两边同时减3，得到2x＝8。\n两边同除以2，得到x＝4。",
+      "family_id": "P-S04-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "4"
+      },
+      "hints": [
+        "整理某一项时，说明等式两边同时进行了什么操作。"
+      ],
+      "instance_id": "seed-S04-P05",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S04",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S04",
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S04-P05"
+        }
+      ],
+      "stem": "解方程：2x＋3＝11，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "4",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S04-P06",
+      "evaluation_only": false,
+      "explanation": "两边同时加5，得到3x＝12。\n两边同除以3，得到x＝4。",
+      "family_id": "P-S04-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "4"
+      },
+      "hints": [
+        "整理某一项时，说明等式两边同时进行了什么操作。"
+      ],
+      "instance_id": "seed-S04-P06",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S04",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S04",
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S04-P06"
+        }
+      ],
+      "stem": "解方程：3x−5＝7，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "3",
+      "curriculum_id": null,
+      "difficulty": 3,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S04-P07",
+      "evaluation_only": false,
+      "explanation": "两边同时减2x，得到3x＋4＝13。\n两边再减4，得到3x＝9。\n两边除以3，得到x＝3。",
+      "family_id": "P-S04-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "3"
+      },
+      "hints": [
+        "整理某一项时，说明等式两边同时进行了什么操作。"
+      ],
+      "instance_id": "seed-S04-P07",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S04",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S04",
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S04-P07"
+        }
+      ],
+      "stem": "解方程：5x＋4＝2x＋13，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "4",
+      "curriculum_id": null,
+      "difficulty": 3,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S04-P08",
+      "evaluation_only": false,
+      "explanation": "两边同时减x，得到3x−7＝5。\n两边加7，得到3x＝12。\n两边除以3，得到x＝4。",
+      "family_id": "P-S04-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "4"
+      },
+      "hints": [
+        "整理某一项时，说明等式两边同时进行了什么操作。"
+      ],
+      "instance_id": "seed-S04-P08",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S04",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S04",
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S04-P08"
+        }
+      ],
+      "stem": "解方程：4x−7＝x＋5，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-4",
+      "curriculum_id": null,
+      "difficulty": 3,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S04-P09",
+      "evaluation_only": false,
+      "explanation": "两边减6，得到−x＝4。\n两边同除以−1，得到x＝−4。",
+      "family_id": "P-S04-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "-4"
+      },
+      "hints": [
+        "整理某一项时，说明等式两边同时进行了什么操作。"
+      ],
+      "instance_id": "seed-S04-P09",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S04",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S04",
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S04-P09"
+        }
+      ],
+      "stem": "解方程：−x＋6＝10，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-4",
+      "curriculum_id": null,
+      "difficulty": 3,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S04-P10",
+      "evaluation_only": false,
+      "explanation": "两边减5x，得到−3x−3＝9。\n两边加3，得到−3x＝12。\n两边同除以−3，得到x＝−4。",
+      "family_id": "P-S04-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "-4"
+      },
+      "hints": [
+        "整理某一项时，说明等式两边同时进行了什么操作。"
+      ],
+      "instance_id": "seed-S04-P10",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S04",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S04",
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S04-P10"
+        }
+      ],
+      "stem": "解方程：2x−3＝5x＋9，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "4",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S05-P01",
+      "evaluation_only": false,
+      "explanation": "两边同除以3。\nx＝12÷3＝4。",
+      "family_id": "P-S05-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "4"
+      },
+      "hints": [
+        "未知数的系数是什么？两边要同除以哪个非零数？"
+      ],
+      "instance_id": "seed-S05-P01",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S05",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S05",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S05-P01"
+        }
+      ],
+      "stem": "把未知数系数化为1：3x＝12，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-5",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S05-P02",
+      "evaluation_only": false,
+      "explanation": "两边同除以−2。\nx＝10÷(−2)＝−5。",
+      "family_id": "P-S05-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "-5"
+      },
+      "hints": [
+        "未知数的系数是什么？两边要同除以哪个非零数？"
+      ],
+      "instance_id": "seed-S05-P02",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S05",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S05",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S05-P02"
+        }
+      ],
+      "stem": "把未知数系数化为1：−2x＝10，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-3",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S05-P03",
+      "evaluation_only": false,
+      "explanation": "两边同除以5。\nx＝−15÷5＝−3。",
+      "family_id": "P-S05-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "-3"
+      },
+      "hints": [
+        "未知数的系数是什么？两边要同除以哪个非零数？"
+      ],
+      "instance_id": "seed-S05-P03",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S05",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S05",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S05-P03"
+        }
+      ],
+      "stem": "把未知数系数化为1：5x＝−15，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "5",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S05-P04",
+      "evaluation_only": false,
+      "explanation": "两边同除以−4。\nx＝(−20)÷(−4)＝5。",
+      "family_id": "P-S05-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "5"
+      },
+      "hints": [
+        "未知数的系数是什么？两边要同除以哪个非零数？"
+      ],
+      "instance_id": "seed-S05-P04",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S05",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S05",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S05-P04"
+        }
+      ],
+      "stem": "把未知数系数化为1：−4x＝−20，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "6",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S05-P05",
+      "evaluation_only": false,
+      "explanation": "两边同除以1/2，等价于同乘2。\nx＝3×2＝6。",
+      "family_id": "P-S05-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "6"
+      },
+      "hints": [
+        "未知数的系数是什么？两边要同除以哪个非零数？"
+      ],
+      "instance_id": "seed-S05-P05",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S05",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S05",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S05-P05"
+        }
+      ],
+      "stem": "把未知数系数化为1：(1/2)x＝3，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-6",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S05-P06",
+      "evaluation_only": false,
+      "explanation": "两边同时乘3。\nx＝−2×3＝−6。",
+      "family_id": "P-S05-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "-6"
+      },
+      "hints": [
+        "未知数的系数是什么？两边要同除以哪个非零数？"
+      ],
+      "instance_id": "seed-S05-P06",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S05",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S05",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S05-P06"
+        }
+      ],
+      "stem": "把未知数系数化为1：x/3＝−2，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "6",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S05-P07",
+      "evaluation_only": false,
+      "explanation": "两边同除以3/2，即同乘2/3。\nx＝9×(2/3)＝6。",
+      "family_id": "P-S05-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "6"
+      },
+      "hints": [
+        "未知数的系数是什么？两边要同除以哪个非零数？"
+      ],
+      "instance_id": "seed-S05-P07",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S05",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S05",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S05-P07"
+        }
+      ],
+      "stem": "把未知数系数化为1：(3/2)x＝9，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "5",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S05-P08",
+      "evaluation_only": false,
+      "explanation": "两边同除以0.2。\nx＝1÷0.2＝5。",
+      "family_id": "P-S05-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "5"
+      },
+      "hints": [
+        "未知数的系数是什么？两边要同除以哪个非零数？"
+      ],
+      "instance_id": "seed-S05-P08",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S05",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S05",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S05-P08"
+        }
+      ],
+      "stem": "把未知数系数化为1：0.2x＝1，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "-7",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S05-P09",
+      "evaluation_only": false,
+      "explanation": "−x的系数是−1。\n两边同除以−1，得到x＝−7。",
+      "family_id": "P-S05-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "-7"
+      },
+      "hints": [
+        "未知数的系数是什么？两边要同除以哪个非零数？"
+      ],
+      "instance_id": "seed-S05-P09",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S05",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S05",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S05-P09"
+        }
+      ],
+      "stem": "把未知数系数化为1：−x＝7，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "0",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S05-P10",
+      "evaluation_only": false,
+      "explanation": "两边同除以非零数7。\nx＝0÷7＝0。",
+      "family_id": "P-S05-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "number",
+        "value": "0"
+      },
+      "hints": [
+        "未知数的系数是什么？两边要同除以哪个非零数？"
+      ],
+      "instance_id": "seed-S05-P10",
+      "media": [],
+      "misconceptions": [],
+      "options": [],
+      "pool": "practice",
+      "primary_skill": "S05",
+      "question_type": "number",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S05",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S05-P10"
+        }
+      ],
+      "stem": "把未知数系数化为1：7x＝0，x＝____。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "A",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S06-P01",
+      "evaluation_only": false,
+      "explanation": "代入左边：2×3＋1＝7。\n代入右边：7。\n两边相等，所以是解。",
+      "family_id": "P-S06-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "choice",
+        "value": "A"
+      },
+      "hints": [
+        "分别计算左边与右边，不要只算其中一边。"
+      ],
+      "instance_id": "seed-S06-P01",
+      "media": [],
+      "misconceptions": [],
+      "options": [
+        {
+          "id": "A",
+          "math_value": true,
+          "text": "是"
+        },
+        {
+          "id": "B",
+          "math_value": false,
+          "text": "不是"
+        }
+      ],
+      "pool": "practice",
+      "primary_skill": "S06",
+      "question_type": "choice",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S06",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S06-P01"
+        }
+      ],
+      "stem": "判断：x＝3是不是方程2x＋1＝7的解？",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "B",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S06-P02",
+      "evaluation_only": false,
+      "explanation": "代入左边：3×(−2)−1＝−7。\n代入右边：5。\n两边不相等，所以不是解。",
+      "family_id": "P-S06-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "choice",
+        "value": "B"
+      },
+      "hints": [
+        "分别计算左边与右边，不要只算其中一边。"
+      ],
+      "instance_id": "seed-S06-P02",
+      "media": [],
+      "misconceptions": [],
+      "options": [
+        {
+          "id": "A",
+          "math_value": true,
+          "text": "是"
+        },
+        {
+          "id": "B",
+          "math_value": false,
+          "text": "不是"
+        }
+      ],
+      "pool": "practice",
+      "primary_skill": "S06",
+      "question_type": "choice",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S06",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S06-P02"
+        }
+      ],
+      "stem": "判断：x＝−2是不是方程3x−1＝5的解？",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "A",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S06-P03",
+      "evaluation_only": false,
+      "explanation": "代入左边：2×(4−1)＝6。\n代入右边：6。\n两边相等，所以是解。",
+      "family_id": "P-S06-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "choice",
+        "value": "A"
+      },
+      "hints": [
+        "分别计算左边与右边，不要只算其中一边。"
+      ],
+      "instance_id": "seed-S06-P03",
+      "media": [],
+      "misconceptions": [],
+      "options": [
+        {
+          "id": "A",
+          "math_value": true,
+          "text": "是"
+        },
+        {
+          "id": "B",
+          "math_value": false,
+          "text": "不是"
+        }
+      ],
+      "pool": "practice",
+      "primary_skill": "S06",
+      "question_type": "choice",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S06",
+        "S01",
+        "S02"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S06-P03"
+        }
+      ],
+      "stem": "判断：x＝4是不是方程2(x−1)＝6的解？",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "B",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S06-P04",
+      "evaluation_only": false,
+      "explanation": "代入左边：−3×1＋2＝−1。\n代入右边：5。\n两边不相等，所以不是解。",
+      "family_id": "P-S06-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "choice",
+        "value": "B"
+      },
+      "hints": [
+        "分别计算左边与右边，不要只算其中一边。"
+      ],
+      "instance_id": "seed-S06-P04",
+      "media": [],
+      "misconceptions": [],
+      "options": [
+        {
+          "id": "A",
+          "math_value": true,
+          "text": "是"
+        },
+        {
+          "id": "B",
+          "math_value": false,
+          "text": "不是"
+        }
+      ],
+      "pool": "practice",
+      "primary_skill": "S06",
+      "question_type": "choice",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S06",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S06-P04"
+        }
+      ],
+      "stem": "判断：x＝1是不是方程−3x＋2＝5的解？",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "B",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S06-P05",
+      "evaluation_only": false,
+      "explanation": "代入左边：4×2−3＝5。\n代入右边：6。\n两边不相等，所以不是解。",
+      "family_id": "P-S06-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "choice",
+        "value": "B"
+      },
+      "hints": [
+        "分别计算左边与右边，不要只算其中一边。"
+      ],
+      "instance_id": "seed-S06-P05",
+      "media": [],
+      "misconceptions": [],
+      "options": [
+        {
+          "id": "A",
+          "math_value": true,
+          "text": "是"
+        },
+        {
+          "id": "B",
+          "math_value": false,
+          "text": "不是"
+        }
+      ],
+      "pool": "practice",
+      "primary_skill": "S06",
+      "question_type": "choice",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S06",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S06-P05"
+        }
+      ],
+      "stem": "判断：x＝2是不是方程4x−3＝6的解？",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "B",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S06-P06",
+      "evaluation_only": false,
+      "explanation": "代入左边：5×0＋4＝4。\n代入右边：0。\n两边不相等，所以不是解。",
+      "family_id": "P-S06-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "choice",
+        "value": "B"
+      },
+      "hints": [
+        "分别计算左边与右边，不要只算其中一边。"
+      ],
+      "instance_id": "seed-S06-P06",
+      "media": [],
+      "misconceptions": [],
+      "options": [
+        {
+          "id": "A",
+          "math_value": true,
+          "text": "是"
+        },
+        {
+          "id": "B",
+          "math_value": false,
+          "text": "不是"
+        }
+      ],
+      "pool": "practice",
+      "primary_skill": "S06",
+      "question_type": "choice",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S06",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S06-P06"
+        }
+      ],
+      "stem": "判断：x＝0是不是方程5x＋4＝0的解？",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "B",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S06-P07",
+      "evaluation_only": false,
+      "explanation": "代入左边：2×1＋3＝5。\n代入右边：1＋5＝6。\n两边不相等，所以不是解。",
+      "family_id": "P-S06-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "choice",
+        "value": "B"
+      },
+      "hints": [
+        "分别计算左边与右边，不要只算其中一边。"
+      ],
+      "instance_id": "seed-S06-P07",
+      "media": [],
+      "misconceptions": [],
+      "options": [
+        {
+          "id": "A",
+          "math_value": true,
+          "text": "是"
+        },
+        {
+          "id": "B",
+          "math_value": false,
+          "text": "不是"
+        }
+      ],
+      "pool": "practice",
+      "primary_skill": "S06",
+      "question_type": "choice",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S06",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S06-P07"
+        }
+      ],
+      "stem": "判断：x＝1是不是方程2x＋3＝x＋5的解？",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "A",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S06-P08",
+      "evaluation_only": false,
+      "explanation": "代入左边：4×(1/2)＋1＝3。\n代入右边：3。\n两边相等，所以是解。",
+      "family_id": "P-S06-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "choice",
+        "value": "A"
+      },
+      "hints": [
+        "分别计算左边与右边，不要只算其中一边。"
+      ],
+      "instance_id": "seed-S06-P08",
+      "media": [],
+      "misconceptions": [],
+      "options": [
+        {
+          "id": "A",
+          "math_value": true,
+          "text": "是"
+        },
+        {
+          "id": "B",
+          "math_value": false,
+          "text": "不是"
+        }
+      ],
+      "pool": "practice",
+      "primary_skill": "S06",
+      "question_type": "choice",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S06",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S06-P08"
+        }
+      ],
+      "stem": "判断：x＝1/2是不是方程4x＋1＝3的解？",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "A",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S06-P09",
+      "evaluation_only": false,
+      "explanation": "代入左边：−((−3)＋2)＝1。\n代入右边：1。\n两边相等，所以是解。",
+      "family_id": "P-S06-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "choice",
+        "value": "A"
+      },
+      "hints": [
+        "分别计算左边与右边，不要只算其中一边。"
+      ],
+      "instance_id": "seed-S06-P09",
+      "media": [],
+      "misconceptions": [],
+      "options": [
+        {
+          "id": "A",
+          "math_value": true,
+          "text": "是"
+        },
+        {
+          "id": "B",
+          "math_value": false,
+          "text": "不是"
+        }
+      ],
+      "pool": "practice",
+      "primary_skill": "S06",
+      "question_type": "choice",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S06",
+        "S01",
+        "S02"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S06-P09"
+        }
+      ],
+      "stem": "判断：x＝−3是不是方程−(x＋2)＝1的解？",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "A",
+      "curriculum_id": null,
+      "difficulty": 2,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S06-P10",
+      "evaluation_only": false,
+      "explanation": "代入左边：(−2)×((−2)−3)＝10。\n代入右边：10。\n两边相等，所以是解。",
+      "family_id": "P-S06-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "choice",
+        "value": "A"
+      },
+      "hints": [
+        "分别计算左边与右边，不要只算其中一边。"
+      ],
+      "instance_id": "seed-S06-P10",
+      "media": [],
+      "misconceptions": [],
+      "options": [
+        {
+          "id": "A",
+          "math_value": true,
+          "text": "是"
+        },
+        {
+          "id": "B",
+          "math_value": false,
+          "text": "不是"
+        }
+      ],
+      "pool": "practice",
+      "primary_skill": "S06",
+      "question_type": "choice",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S06",
+        "S01",
+        "S02"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S06-P10"
+        }
+      ],
+      "stem": "判断：x＝−2是不是方程−2(x−3)＝10的解？",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "A",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S04-P11",
+      "evaluation_only": false,
+      "explanation": "等式两边同时加4，得 x＝−1＋4。\n计算得 x＝3，所以选择A。",
+      "family_id": "P-S04-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "choice",
+        "value": "A"
+      },
+      "hints": [
+        "整理某一项时，说明等式两边同时进行了什么操作。"
+      ],
+      "instance_id": "seed-S04-P11",
+      "media": [],
+      "misconceptions": [],
+      "options": [
+        {
+          "id": "A",
+          "math_value": "3",
+          "text": "x＝3"
+        },
+        {
+          "id": "B",
+          "math_value": "−5",
+          "text": "x＝−5"
+        },
+        {
+          "id": "C",
+          "math_value": "−3",
+          "text": "x＝−3"
+        },
+        {
+          "id": "D",
+          "math_value": "5",
+          "text": "x＝5"
+        }
+      ],
+      "pool": "practice",
+      "primary_skill": "S04",
+      "question_type": "choice",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S04",
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S04-P11"
+        }
+      ],
+      "stem": "选择题：方程 x−4＝−1 的解是（ ）。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    },
+    {
+      "answer": "A",
+      "curriculum_id": null,
+      "difficulty": 1,
+      "draft_gaps": [
+        "human_review",
+        "source_usage_scope",
+        "curriculum_mapping",
+        "variant_kind"
+      ],
+      "draft_id": "S05-P11",
+      "evaluation_only": false,
+      "explanation": "等式两边同时除以−2，得 x＝8÷（−2）。\n计算得 x＝−4，所以选择A。",
+      "family_id": "P-S05-FORWARD",
+      "grade": 7,
+      "grading": {
+        "kind": "choice",
+        "value": "A"
+      },
+      "hints": [
+        "未知数的系数是什么？两边要同除以哪个非零数？"
+      ],
+      "instance_id": "seed-S05-P11",
+      "media": [],
+      "misconceptions": [],
+      "options": [
+        {
+          "id": "A",
+          "math_value": "−4",
+          "text": "x＝−4"
+        },
+        {
+          "id": "B",
+          "math_value": "4",
+          "text": "x＝4"
+        },
+        {
+          "id": "C",
+          "math_value": "−6",
+          "text": "x＝−6"
+        },
+        {
+          "id": "D",
+          "math_value": "6",
+          "text": "x＝6"
+        }
+      ],
+      "pool": "practice",
+      "primary_skill": "S05",
+      "question_type": "choice",
+      "release_id": "draft",
+      "review": {
+        "status": "pending"
+      },
+      "schema_version": 1,
+      "skills": [
+        "S05",
+        "S01"
+      ],
+      "source_refs": [
+        {
+          "author": "循知 · AI 辅助自编练习",
+          "qid": "S05-P11"
+        }
+      ],
+      "stem": "选择题：方程 −2x＝8 的解是（ ）。",
+      "unit_id": "一元一次方程基础求解及前置运算",
+      "variant_kind": null
+    }
+  ],
+  "reviews": [],
+  "schema_version": 1
+}

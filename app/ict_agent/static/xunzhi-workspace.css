@@ -1,0 +1,123 @@
+/* Screen presentation only. Navigation, actions, print templates, native [hidden]
+   semantics, answer/mark states and the geometry of maps/scans are not changed. */
+@media screen {
+  :root, html:is([data-student-practice],[data-teacher-workspace]) {
+    --ios-bg:var(--xz-bg); --ios-label:var(--xz-ink); --ios-muted:var(--xz-muted);
+    --ios-paper:var(--xz-paper); --ios-fill:var(--xz-paper-2);
+    --ios-separator:var(--xz-line); --ios-field:var(--xz-field);
+    --ios-tint:var(--xz-action); --ios-action:var(--xz-solid); --ios-action-hover:var(--xz-solid-hover);
+    --ios-wash:var(--xz-tint); --ios-focus:var(--xz-action);
+    --ios-success:var(--xz-good); --ios-success-fill:var(--xz-good-bg);
+    --ios-danger:var(--xz-proof); --ios-danger-fill:var(--xz-proof-bg);
+    --ios-warning:var(--xz-amber); --ios-warning-fill:var(--xz-amber-bg);
+    --ios-glass:var(--xz-frost); --ios-glass-edge:var(--xz-line); --ios-shine:var(--xz-shine);
+    --ios-radius-card:19px; --ios-radius-field:var(--xz-control); --ios-card-shadow:var(--xz-shadow);
+    --ios-glass-shadow:var(--xz-shadow),inset 0 1px 0 var(--xz-shine);
+    --space-brand:var(--xz-solid); --student-tint:var(--xz-tint);
+    --student-header:var(--xz-frost); --student-paper:var(--xz-paper);
+    --student-navigation:var(--xz-frost); --student-background:var(--xz-bg);
+    color:var(--xz-ink); background:var(--xz-bg);
+  }
+  body,html:is([data-student-practice],[data-teacher-workspace]) body {background:var(--xz-bg);color:var(--xz-ink)}
+  .topbar,html:is([data-student-practice],[data-teacher-workspace]) .topbar {
+    min-height:58px;padding-inline:3px;border:0;border-block-end:1px solid var(--xz-line);
+    border-radius:0;background:var(--xz-frost);box-shadow:none;
+  }
+  .brand-mark,html:is([data-student-practice],[data-teacher-workspace]) .brand-mark {
+    color:#fff;background:var(--xz-solid);border:1px solid #719add;border-radius:12px 12px 5px 12px;
+    font-family:var(--xz-display);box-shadow:inset 0 0 0 2px var(--xz-solid),inset 0 0 0 3px #c0d9ff99;
+  }
+  .brand-sub{letter-spacing:.13em}
+  html:is([data-teacher-workspace],[data-student-practice]) :is(.wf-nav,.pr-nav){
+    border-color:var(--xz-line);box-shadow:var(--xz-shadow),inset 0 1px 0 var(--xz-shine);
+  }
+  :root button:is(.primary,.secondary),html:is([data-student-practice],[data-teacher-workspace]) button:is(.primary,.secondary){
+    border-radius:var(--xz-control);
+  }
+
+  /* The welcome cover is a squared notebook with a ruled blue margin, not a glass orb.
+     The existing copy, switcher and real registration form remain the same nodes. */
+  #auth-panel .intro {
+    border:1px solid #17478e;border-inline-start:5px solid #91bdff;border-radius:7px 24px 24px 24px;
+    background:var(--xz-cover);color:var(--xz-cover-ink);box-shadow:var(--xz-shadow);
+  }
+  #auth-panel .intro::before {
+    inset:0 0 0 36%;width:auto;height:auto;aspect-ratio:auto;transform:none;border:0;border-radius:0;box-shadow:none;
+    background:linear-gradient(#e3f1ff17 1px,transparent 1px),linear-gradient(90deg,#e3f1ff17 1px,transparent 1px);
+    background-size:22px 22px;mask-image:linear-gradient(90deg,transparent,#000 75%);
+  }
+  #auth-panel .intro::after {
+    inset:auto 16px 15px auto;width:37%;height:31%;aspect-ratio:auto;border:0;border-radius:0;box-shadow:none;transform:none;
+    background:var(--xz-cover-art) right bottom / contain no-repeat; opacity:.95;
+  }
+  #auth-panel .intro-symbol {color:transparent;text-shadow:none}
+  #auth-panel .intro h1 {font-family:var(--xz-display);letter-spacing:-.035em;font-size:clamp(2.5rem,4.3vw,4.1rem);line-height:1.14}
+  #auth-panel :is(.intro-kicker,.intro-copy,.intro-note){color:var(--xz-cover-soft)}
+  #auth-panel .intro-note {max-width:60%}
+  #auth-panel .auth-card {border:1px solid var(--xz-line);border-radius:20px 6px 20px 20px;box-shadow:var(--xz-shadow)}
+  #auth-panel .auth-card h2 {font-family:var(--xz-display);color:var(--xz-ink)}
+  .switcher button[aria-pressed=true]{color:var(--xz-action)}
+  .auth-card :is(.privacy-note,.hint){color:var(--xz-muted)}
+
+  /* The individual workbenches read like the same set of sheets, including empty states. */
+  html[data-teacher-workspace] .wf-body,
+  html[data-teacher-workspace] :is(.action-strip,.detail),
+  html[data-student-practice]:not([data-student-practice=home],[data-student-practice=photo],[data-student-practice=answer]) #practice-root>.pr-body,
+  html[data-student-practice] :is(.student-class-slot,#student-workflow-slot,#student-recovery-slot):not(:has(.answer-paper)) {
+    border-color:var(--xz-line);border-radius:var(--xz-card);background-color:var(--xz-paper);box-shadow:var(--xz-shadow);
+  }
+  html[data-teacher-workspace] :is(.wf-body,.action-strip) {border-block-start:2px solid var(--xz-ruling)}
+  html[data-teacher-workspace] .wf-body>h2,
+  html[data-teacher-workspace] :is(.wf-heading,.action-strip,.section-heading)>h2,
+  html[data-teacher-workspace] .action-strip>div>h2,
+  html[data-student-practice]:not([data-student-practice=home],[data-student-practice=photo]) .pr-panel-title,
+  html[data-student-practice] .student-class-slot .section-heading h2,
+  html[data-student-practice] .student-join-dialog h2 {
+    font-family:var(--xz-display);color:var(--xz-ink);letter-spacing:.005em;line-height:1.26;
+  }
+  html[data-teacher-workspace] .wf-body>h2{padding-bottom:12px;border-bottom:1px solid var(--xz-line)}
+  html[data-teacher-workspace] :is(.class-list .class-card,.workflow .wf-sheet,.classroom-panel,.pt-panel,.scan-tools),
+  html[data-student-practice] :is(.class-list .class-card,.classroom-panel,.pt-panel,.scan-tools){
+    border-radius:var(--xz-card);border-color:var(--xz-line)
+  }
+  html[data-teacher-workspace] .class-card.selected,
+  html[data-student-practice] .class-card.selected{border-color:var(--xz-ruling);box-shadow:inset 3px 0 var(--xz-solid)}
+  .wf-body .wf-toolbar, .pr-daily-head {row-gap:7px}
+  .pr-daily-head{border-bottom:1px solid var(--xz-line);padding-bottom:12px}
+  html[data-student-practice] .pr-group-progress,
+  html[data-student-practice] .pr-note:not(.error):not([data-state]){background-color:var(--xz-paper-2)}
+  html[data-student-practice] .pr-source,.wf-body .muted {color:var(--xz-muted)}
+  html[data-student-practice] :is(.pr-body,.student-class-slot) .pr-empty,
+  html[data-teacher-workspace] .wf-body .empty {border:1px dashed var(--xz-field);background:var(--xz-paper-2);color:var(--xz-muted)}
+  html[data-student-practice] .student-join-dialog,html .pr-intake-dialog,html .class-remedial-dialog {
+    color:var(--xz-ink);background:var(--xz-paper);border:1px solid var(--xz-line);border-radius:var(--xz-card);
+    box-shadow:0 16px 62px #0a213b42;
+  }
+  .student-atlas :is(.atlas-current-galaxy,.atlas-example-title),
+  :is(.km-app,.classroom-app,.points-app,.scan-app) h3 {font-family:var(--xz-display)}
+  .workflow .paper-bank-toolbar {box-shadow:0 1px 0 var(--xz-line)}
+  footer {border-top-color:var(--xz-line)}
+}
+@media screen and (max-width:720px){
+  .topbar,html:is([data-student-practice],[data-teacher-workspace]) .topbar {min-height:50px}
+  #auth-panel.auth-layout {align-items:stretch}
+  #auth-panel :is(.intro,.auth-card){width:100%;box-sizing:border-box}
+  #auth-panel .intro h1 {max-width:75%;font-size:clamp(1.9rem,7.2vw,2.6rem)}
+  #auth-panel .intro::after{width:32%;height:58%;right:6px;bottom:3px;opacity:.91}
+  #auth-panel .intro :is(.intro-copy,.learning-path){max-width:70%}
+  #auth-panel .intro-note {max-width:74%}
+  html[data-student-practice] .student-join-dialog,html .pr-intake-dialog,html .class-remedial-dialog{border-radius:21px 21px 12px 12px}
+}
+@media screen and (max-width:425px){
+  #auth-panel .intro::after{width:30%;height:58%;opacity:.88}
+}
+@media screen and (prefers-reduced-transparency:reduce),screen and (prefers-contrast:more){
+  .topbar,html:is([data-student-practice],[data-teacher-workspace]) :is(.topbar,.pr-nav,.wf-nav) {
+    background:var(--xz-paper);-webkit-backdrop-filter:none;backdrop-filter:none;
+  }
+}
+@media screen and (forced-colors:active){
+  #auth-panel .intro::before,#auth-panel .intro::after{background:none}
+  #auth-panel .intro,.wf-body,.auth-card {border:1px solid CanvasText}
+}
+

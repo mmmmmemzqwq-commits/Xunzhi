@@ -1,0 +1,52 @@
+:root{font:1rem/1.65 system-ui,sans-serif;color:#253a33;background:#f5f7f3}body{margin:0}main{max-width:42rem;margin:3rem auto;padding:0 1rem}section{background:#fff;border:1px solid #d4dfd7;border-radius:.75rem;padding:1.25rem;color:#1c3228}label{display:block}button,select{margin:.25rem .5rem .25rem 0;padding:.55rem .7rem;font:inherit}a{color:#225e50}:focus-visible{outline:3px solid #2164a1;outline-offset:.2rem}
+
+/* xz-workspace: generated preview theme */
+/* 循知 · 蓝白卷册 | shared source for the portal and its standalone previews.
+   Tokens have no selectors for content, roles, state or layout. */
+:root {
+  --xz-bg:#f4f8fe; --xz-paper:#ffffff; --xz-paper-2:#eef4fc;
+  --xz-ink:#152943; --xz-muted:#4c607a; --xz-line:#d1deee; --xz-field:#adc1da;
+  --xz-action:#075ac8; --xz-tint:#e3eeff;
+  --xz-solid:#075ac8; --xz-solid-hover:#064fae;
+  --xz-cover:#1956aa; --xz-cover-ink:#ffffff; --xz-cover-soft:#e3efff;
+  --xz-cover-cta:#ffffff; --xz-cover-cta-ink:#114591; --xz-ruling:#76a5e6;
+  --xz-proof:#a43543; --xz-proof-bg:#ffedf0;
+  --xz-amber:#765313; --xz-amber-bg:#fff2d8;
+  --xz-good:#176541; --xz-good-bg:#eaf6ee;
+  --xz-frost:#f8fbffeb; --xz-shine:#ffffffbe;
+  --xz-shadow:0 14px 28px -20px #264d8040;
+  --xz-display:"Songti SC","STSong","SimSun","Noto Serif CJK SC",Georgia,serif;
+  --xz-sans:-apple-system,BlinkMacSystemFont,"Segoe UI Variable","Segoe UI","PingFang SC","Microsoft YaHei UI",system-ui,sans-serif;
+  --xz-card:6px 20px 20px 20px; --xz-control:13px;
+  --xz-ease:cubic-bezier(.22,.72,.3,1); --xz-spring:cubic-bezier(.22,.82,.25,1.12);
+}
+@media(prefers-color-scheme:dark){
+  :root {
+    --xz-bg:#101a2a; --xz-paper:#19283c; --xz-paper-2:#1e3049;
+    --xz-ink:#f1f6ff; --xz-muted:#bccae0; --xz-line:#3b506d; --xz-field:#597291;
+    --xz-action:#92c2ff; --xz-tint:#213c60; --xz-solid:#0870ec; --xz-solid-hover:#0865dc;
+    --xz-cover:#19447f; --xz-cover-soft:#deebff;
+    --xz-proof:#ffa8b4; --xz-proof-bg:#442635;
+    --xz-amber:#f6d799; --xz-amber-bg:#433522; --xz-good:#99ddaf; --xz-good-bg:#1e392e;
+    --xz-frost:#19273cea; --xz-shine:#deebff24; --xz-shadow:0 14px 28px -20px #0009;
+  }
+}
+@media (prefers-reduced-transparency:reduce),(prefers-contrast:more){
+  :root { --xz-frost:var(--xz-paper); }
+}
+
+
+/* Only the retention/export notice is styled; retired learning routes stay retired. */
+@media screen {
+  :root{color-scheme:light dark;font-family:var(--xz-sans);color:var(--xz-ink);background:var(--xz-bg)}
+  section{background:var(--xz-paper);color:var(--xz-ink);border-color:var(--xz-line);
+    border-top:3px solid var(--xz-ruling);border-radius:var(--xz-card);box-shadow:var(--xz-shadow)}
+  h1,h2{font-family:var(--xz-display)}a{color:var(--xz-action)}
+  button,select{min-height:44px;max-width:100%;border:1px solid var(--xz-field);border-radius:var(--xz-control);background:var(--xz-paper);color:var(--xz-ink)}
+  button{background:var(--xz-solid);border-color:var(--xz-solid);color:white}
+  button:disabled{opacity:.57}
+  :focus-visible{outline:3px solid var(--xz-action)}
+}
+
+
+/* xz-workspace: end preview theme */

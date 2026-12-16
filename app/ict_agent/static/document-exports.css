@@ -1,0 +1,22 @@
+/* Download actions stay in the question margin, not a second workbench. */
+.doc-controls{border-top:1px solid #d7e2d9;margin:16px 0 8px;padding-top:10px;min-width:0;color:#173747;overflow-wrap:anywhere}
+.doc-label{font-size:12px;font-weight:600;color:#2f705d}
+.doc-actions{display:flex;flex-wrap:wrap;gap:7px 10px;align-items:center;margin-top:6px;min-width:0}
+.doc-actions button{font-size:12px;padding:8px 11px;max-width:100%;white-space:normal}
+.doc-actions .doc-version-label{display:flex;align-items:center;gap:7px;min-width:0;font-size:12px;margin:0}
+.doc-controls select.doc-variant{width:auto;min-width:0;max-width:100%;min-height:36px;padding:6px 8px;font-size:12px}
+.doc-status{font-size:12px;line-height:1.7;margin:6px 0 0;color:#5a6e64;max-width:65ch}
+.doc-controls[data-state=error] .doc-status,.doc-controls[data-state=restricted] .doc-status{color:#8b563b}
+.doc-pick-label{display:inline-flex;align-items:center;gap:7px;min-width:0;font-size:12px;color:#51645e;margin:8px 0}
+.doc-feedback-picks{display:flex;flex-wrap:wrap;gap:0 16px;min-width:0}
+.doc-display{margin:10px 0;max-width:65ch;min-width:0;font-size:12px}
+.doc-display summary{cursor:pointer;color:#2f705d}
+.doc-display label.doc-display-label{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:12px;font-weight:400}
+.doc-display input.doc-display-choice{width:18px;height:18px;min-height:18px;flex:0 0 18px;padding:0;accent-color:#2f705d}
+.doc-display-choice:focus-visible{outline:2px solid #2f705d;outline-offset:3px}
+.doc-controls[data-doc-kind=whole]{flex-basis:100%}
+input.doc-pick{width:18px;height:18px;min-height:18px;flex:0 0 18px;padding:0;accent-color:#2f705d}
+.doc-controls :is(button,select):focus-visible,input.doc-pick:focus-visible{outline:2px solid #2f705d;outline-offset:3px}
+.doc-controls [hidden]{display:none!important}
+@media(max-width:600px){.doc-actions{align-items:flex-start}.doc-controls{width:100%}.doc-version-label{flex-wrap:wrap}.doc-controls select.doc-variant{max-width:170px}}
+@media(prefers-reduced-motion:reduce){.doc-controls *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

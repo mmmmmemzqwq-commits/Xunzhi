@@ -1,0 +1,633 @@
+/* iOS-inspired feature surfaces. This layer never controls visibility or routing. */
+:root {
+  --if-surface: var(--ios-paper, #fff);
+  --if-fill: var(--ios-fill, #f1f2f7);
+  --if-label: var(--ios-label, #171820);
+  --if-muted: var(--ios-muted, #565966);
+  --if-line: var(--ios-separator, #d9dbe5);
+  --if-blue: var(--ios-tint, #075ac8);
+  --if-action: var(--ios-action, #075ac8);
+  --if-blue-fill: var(--ios-wash, #eaf2ff);
+  --if-good: var(--ios-success, #167546);
+  --if-good-fill: var(--ios-success-fill, #e5f6ed);
+  --if-bad: var(--ios-danger, #b5263e);
+  --if-bad-outline: #aa3f54;
+  --if-bad-fill: var(--ios-danger-fill, #fff0f2);
+  --if-warn: var(--ios-warning, #77500d);
+  --if-warn-fill: var(--ios-warning-fill, #fff2d8);
+  --if-radius: var(--ios-radius-card, 24px);
+  --if-control: 13px;
+  --if-spring: var(--ios-spring, cubic-bezier(.2,.8,.25,1.12));
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --if-bad-outline: var(--if-bad);
+  }
+}
+
+/* A grouped workbench with a quiet, independent paper canvas. */
+html[data-teacher-workspace] :is(.wf-body,.wf-sheet),
+html[data-student-practice]:not([data-student-practice=home]) #practice-root>.pr-body,
+html[data-student-practice] :is(.student-class-slot,#student-workflow-slot,#student-recovery-slot) {
+  border-color: var(--if-line);
+  border-radius: var(--if-radius);
+  background: var(--if-surface);
+  color: var(--if-label);
+}
+html[data-student-practice] #student-workflow-slot:has(.answer-paper),
+html[data-student-practice=photo] #practice-root>.pr-body:has(.photo-worksheet:not([hidden])) {
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+html[data-teacher-workspace] .wf-body {
+  padding: clamp(17px, 2.8vw, 36px);
+}
+html[data-teacher-workspace] .wf-body>h2 {
+  margin-block: 0 .6em;
+  font-size: clamp(25px, 2.7vw, 32px);
+  font-weight: 720;
+  line-height: 1.25;
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
+}
+.wf-body h3,
+.practice-panel .pr-panel-title,
+:is(.classroom-app,.points-app,.scan-app,.km-app) h3 {
+  font-size: clamp(17px, 1.7vw, 21px);
+  letter-spacing: -.015em;
+}
+.workflow .wf-sheet,
+.workflow .answer-paper,
+.photo-worksheet.answer-paper {
+  border-radius: var(--if-radius);
+  background: var(--if-surface);
+  border-color: var(--if-line);
+}
+.workflow .wf-sheet h2,
+.workflow .wf-sheet h3 {
+  font-family: inherit;
+  letter-spacing: -.025em;
+}
+html[data-teacher-workspace] .wf-sheet:not(.classroom-paper-preview) {
+  box-shadow: 0 4px 16px rgb(25 41 73 / .055);
+}
+:is(.workflow,.practice-panel) :is(.wf-task-row,.pr-item,.wf-question,.pr-question) {
+  border-color: var(--if-line);
+}
+html[data-student-practice] :is(.wf-task-row,.classroom-row) {
+  background: transparent;
+  border-color: var(--if-line);
+}
+.wf-body :is(.wf-task-row,.pr-item) {
+  padding-inline: 7px;
+}
+.wf-task-row:has(>div:first-child)>div:first-child,
+.pr-item>div:first-child {
+  min-inline-size: 0;
+}
+.workflow .paper-bank-toolbar {
+  top: calc(65px + var(--ios-top-offset, 12px));
+  background: var(--if-surface);
+  border-block-end: 1px solid var(--if-line);
+}
+.workflow .wf-field :is(input:not([type=checkbox],[type=radio]),select,textarea),
+.practice-panel .pr-form :is(input:not([type=checkbox],[type=radio]),select,textarea),
+:is(.classroom-app,.scan-app,.points-app,.km-app,.rt-workbench,.pr-intake-dialog)
+  :is(input:not([type=checkbox],[type=radio]),select,textarea) {
+  min-inline-size: 0;
+  color: var(--if-label);
+  background: var(--if-fill);
+  border-color: var(--if-line);
+  border-radius: var(--if-control);
+}
+.workflow .wf-field :is(input:not([type=checkbox],[type=radio]),select),
+.practice-panel .pr-form :is(input:not([type=checkbox],[type=radio]),select) {
+  min-block-size: 44px;
+}
+.workflow .wf-field :is(input,select,textarea):focus-visible,
+.practice-panel :focus-visible,
+:is(.scan-app,.points-app,.km-app,.kc-card,.rt-card,.rt-workbench,.doc-controls) :focus-visible {
+  outline: 2px solid var(--if-blue);
+  outline-offset: 3px;
+}
+:is(.workflow,.practice-panel,.scan-app,.points-app,.km-app,.rt-workbench)
+  :is(input[type=checkbox],input[type=radio],progress) {
+  accent-color: var(--if-blue);
+}
+:is(.workflow,.practice-panel) :is(.wf-rich,.pr-rich) {
+  scrollbar-color: var(--if-line) transparent;
+}
+.workflow .wf-toolbar {
+  gap: 8px 10px;
+}
+.workflow .wf-checks,
+.workflow .wf-mark-item,
+.practice-panel .pr-form fieldset:not(.pr-options) {
+  border-color: var(--if-line);
+  border-radius: 16px;
+  background: var(--if-fill);
+}
+html[data-teacher-workspace] :is(.wf-feedback,.classroom-roster,.question-rendered-field),
+.workflow .wf-feedback {
+  border-color: var(--if-line);
+  border-radius: 16px;
+  background: var(--if-fill);
+}
+html[data-teacher-workspace] :is(.question-edit-link,.question-edit-text summary,.classroom-roster-details summary) {
+  color: var(--if-blue);
+}
+html[data-teacher-workspace] .wf-banner,
+.workflow .wf-banner {
+  border: 1px solid var(--if-line);
+  border-radius: 14px;
+  background: var(--if-blue-fill);
+  color: var(--if-label);
+}
+.workflow :is(.wf-ai-summary,.wf-ai-item) {
+  border-color: var(--if-line);
+  border-radius: 17px;
+  background: var(--if-blue-fill);
+  color: var(--if-label);
+}
+.workflow .wf-ai-gaps li {
+  border-color: var(--if-line);
+}
+.workflow .wf-ai-confidence {
+  color: var(--if-blue);
+  background: var(--if-surface);
+  font-variant-numeric: tabular-nums;
+}
+.workflow .wf-ai-item .wf-ai-error {
+  color: var(--if-bad);
+  background: var(--if-bad-fill);
+  border-color: currentColor;
+}
+.workflow .wf-ai-item .wf-ai-doubt {
+  color: var(--if-warn);
+  background: var(--if-warn-fill);
+  border-color: currentColor;
+}
+.class-remedial {
+  --error-bar: var(--if-blue);
+  --error-bar-track: var(--if-blue-fill);
+  --error-rule: var(--if-line);
+}
+.class-remedial .class-remedial-chart:not(:empty) {
+  background: var(--if-fill);
+  border-radius: 17px;
+}
+.class-remedial-form-error { color: var(--if-bad); }
+
+/* Student question choices have stable dimensions for every answer state. */
+html[data-student-practice] :is(.pr-muted,.pr-empty,.pr-source,.pr-imported-meta,.pr-daily-diagnosis) {
+  color: var(--if-muted);
+}
+.practice-panel {
+  color: var(--if-label);
+  border-color: var(--if-line);
+  background: var(--if-surface);
+  border-radius: var(--if-radius);
+}
+.practice-panel .pr-item>button,
+.practice-panel .pr-bank-pager button {
+  min-block-size: 44px;
+}
+.practice-panel .pr-question .pr-options legend {
+  color: var(--if-muted);
+}
+.practice-panel .pr-question .pr-options .pr-option {
+  border-color: var(--if-line);
+  border-radius: 16px;
+  background: var(--if-surface);
+  color: var(--if-label);
+  box-shadow: 0 1px 2px rgb(16 28 51 / .06);
+  transition: background-color .17s, border-color .17s, box-shadow .17s, transform .25s var(--if-spring);
+}
+html .practice-panel .pr-question .pr-option:not([data-verdict]) .pr-option-letter {
+  background: var(--if-fill);
+  color: var(--if-muted);
+  border-radius: 10px;
+}
+html .practice-panel .pr-question .pr-option:not([data-verdict]):has(input:checked) {
+  border-color: var(--if-blue);
+  background: var(--if-blue-fill);
+  box-shadow: 0 0 0 1px var(--if-blue);
+}
+html .practice-panel .pr-question .pr-option:not([data-verdict]):has(input:checked) .pr-option-letter {
+  background: var(--if-action);
+  color: var(--ios-on-tint, #fff);
+}
+.practice-panel .pr-question .pr-option:has(input:focus-visible) {
+  outline: 2px solid var(--if-blue);
+  outline-offset: 3px;
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .practice-panel .pr-question .pr-option:not([data-verdict]):hover:not(:has(input:disabled)) {
+    border-color: var(--if-blue);
+    transform: translateY(-1px);
+  }
+}
+.practice-panel .pr-question .pr-option:active:not(:has(input:disabled)) { transform: scale(.982); }
+.practice-panel .pr-question :is(.pr-option,.pr-verdict)[data-verdict=correct] {
+  --answer-state: var(--if-good);
+  --answer-state-fill: var(--if-good-fill);
+}
+.practice-panel .pr-question :is(.pr-option,.pr-verdict)[data-verdict=incorrect] {
+  --answer-state: var(--if-bad);
+  --answer-outline: var(--if-bad-outline);
+  --answer-state-fill: var(--if-bad-fill);
+}
+.practice-panel .pr-question :is(.pr-option,.pr-verdict):is([data-verdict=correct],[data-verdict=incorrect]),
+.practice-panel .pr-question .pr-option:is([data-verdict=correct],[data-verdict=incorrect]):has(input:checked) {
+  color: var(--answer-state);
+  border-color: var(--answer-outline, var(--answer-state));
+  background: var(--answer-state-fill);
+  box-shadow: none;
+}
+.practice-panel .pr-question .pr-option:is([data-verdict=correct],[data-verdict=incorrect]) .pr-option-letter {
+  color: var(--answer-state);
+  background: var(--if-surface);
+}
+html[data-student-practice] :is(.pr-feedback,.pr-answer),
+.practice-panel :is(.pr-feedback,.pr-answer) {
+  border: 1px solid var(--if-line);
+  border-inline-start: 3px solid var(--if-blue);
+  border-radius: 12px;
+  background: var(--if-blue-fill);
+  color: var(--if-label);
+}
+html[data-student-practice] :is(.pr-note,.pr-group-progress),
+.practice-panel :is(.pr-note,.pr-group-progress,.pr-sync,.pr-verdict,.pr-local-recovery) {
+  background: var(--if-fill);
+  border-color: var(--if-line);
+  border-radius: 13px;
+  color: var(--if-label);
+}
+.practice-panel .pr-sync[data-pending]:not([data-pending="0"]) {
+  background: var(--if-warn-fill);
+  color: var(--if-warn);
+}
+.practice-panel :is(.pr-numbers button[aria-current=true],.pr-nav button[aria-pressed=true]:not([aria-current])) {
+  background: var(--if-action);
+  color: var(--ios-on-tint, #fff);
+}
+.pr-question[data-question-motion=next] { --pr-slide-in: 22px; }
+.pr-question[data-question-motion=previous] { --pr-slide-in: -22px; }
+.pr-question[data-question-motion]:is([data-question-motion=next],[data-question-motion=previous]) {
+  animation-timing-function: var(--if-spring);
+  animation-duration: .29s;
+}
+.pr-question[data-question-motion=enter] { animation-duration: .2s; }
+.pr-answer[data-revealing] .pr-reveal-row { animation-timing-function: var(--if-spring); }
+.pr-answer[data-revealing] .pr-reveal-row:nth-child(2) { animation-delay: 70ms; }
+.pr-answer[data-revealing] .pr-reveal-row:nth-child(3) { animation-delay: 140ms; }
+
+/* Individual assignment and camera-upload paper share the removable toolbar. */
+.answer-paper {
+  --paper-ink: var(--if-label);
+  --paper-muted: var(--if-muted);
+  --paper-line: var(--if-line);
+  --paper-soft: var(--if-fill);
+  --paper-blue: var(--if-blue);
+  font-family: inherit;
+}
+.answer-paper .answer-paper-title {
+  font-weight: 740;
+  letter-spacing: -.03em;
+}
+.answer-paper .answer-paper-back,
+.answer-paper .photo-pdf-link {
+  min-block-size: 44px;
+  border-radius: 999px;
+  border-color: var(--if-line);
+  color: var(--if-blue);
+  background: var(--if-fill);
+}
+.answer-paper .photo-pdf-link:is(:hover,:focus-visible) { background: var(--if-blue-fill); }
+.answer-paper .answer-paper-meta { color: var(--if-muted); }
+.answer-paper .answer-editor,
+.answer-paper .answer-editor-input,
+.answer-paper .answer-question .wf-field :is(textarea,select) {
+  background: var(--if-surface);
+  color: var(--if-label);
+  border-color: var(--if-line);
+}
+.answer-paper .answer-editor { border-radius: 16px; }
+.answer-paper :is(.answer-editor-toolbar,.answer-editor-input:disabled,.answer-file) {
+  background: var(--if-fill);
+}
+.answer-paper .answer-editor-toolbar .answer-upload { min-block-size: 44px; }
+.answer-editor-input::placeholder,.answer-file-copy small,.photo-pdf-notice { color: var(--if-muted); }
+.answer-file-name { color: var(--if-blue); }
+.answer-file .answer-file-format { border-radius: 10px; }
+.answer-paper .answer-question+.answer-question { border-block-start: 1px solid var(--if-line); }
+.answer-paper .answer-options label {
+  min-block-size: 44px;
+  border-radius: var(--if-control);
+  background: var(--if-fill);
+}
+.answer-paper .answer-options label:has(input:checked) {
+  border-color: var(--if-blue);
+  background: var(--if-blue-fill);
+}
+.answer-paper #sync-status:not([data-pending="0"]) { color: var(--if-warn); }
+
+.practice-panel .pr-photo { color: var(--if-label); }
+.practice-panel :is(.pr-photo-pick,.pr-photo-result:not(:empty),.pr-photo-pages li) {
+  background: var(--if-surface);
+  border-color: var(--if-line);
+  border-radius: 16px;
+}
+.practice-panel :is(.pr-photo-pick,.pr-photo-pages img) { background: var(--if-fill); }
+.practice-panel .pr-photo-pick { border-style: dashed; }
+.practice-panel :is(.pr-photo-pick,.pr-photo-result) .primary {
+  background: var(--if-action);
+  border-color: var(--if-action);
+  color: var(--ios-on-tint, #fff);
+}
+.practice-panel :is(.pr-photo-analysis summary,.pr-imported-progress) { color: var(--if-blue); }
+.practice-panel .pr-photo-observation { border-color: var(--if-line); }
+.practice-panel .pr-photo-observation-copy { color: var(--if-muted); }
+.practice-panel .pr-photo-verdict {
+  border-radius: 999px;
+  color: var(--if-muted);
+  background: var(--if-fill);
+}
+.practice-panel .pr-photo-observation[data-state=possible_error] .pr-photo-verdict {
+  color: var(--if-warn);
+  background: var(--if-warn-fill);
+}
+.photo-worksheet-check [data-verdict=correct] { color: var(--if-good); }
+.photo-worksheet-check :is([data-verdict=partial],[data-verdict=uncertain]) { color: var(--if-warn); }
+.photo-worksheet-check [data-verdict=incorrect] { color: var(--if-bad); }
+
+/* Modal surfaces animate only when the existing dialog state opens. */
+:is(.pr-intake-dialog,.class-remedial-dialog,.student-join-dialog) {
+  color: var(--if-label);
+  border-color: var(--if-line);
+  border-radius: min(28px, var(--if-radius));
+  background: var(--if-surface);
+  box-shadow: 0 16px 54px rgb(17 24 39 / .22);
+}
+html[data-student-practice] .student-join-dialog {
+  color: var(--if-label);
+  border-color: var(--if-line);
+  border-radius: var(--if-radius);
+  background: var(--if-surface);
+}
+:is(.pr-intake-dialog,.class-remedial-dialog,.student-join-dialog)::backdrop {
+  background: rgb(13 20 42 / .45);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+.pr-intake-question { border-color: var(--if-line); }
+@media (prefers-reduced-motion:no-preference) {
+  :is(.pr-intake-dialog,.class-remedial-dialog,.student-join-dialog)[open] {
+    animation: if-sheet-arrive .3s var(--if-spring) both;
+  }
+  :is(.pr-intake-dialog,.class-remedial-dialog,.student-join-dialog)[open]::backdrop {
+    animation: if-shade-arrive .2s ease-out both;
+  }
+  @keyframes if-sheet-arrive {
+    from { transform: translateY(16px) scale(.98); opacity: .2; }
+    to { transform: translateY(0) scale(1); opacity: 1; }
+  }
+  @keyframes if-shade-arrive { from { opacity: 0; } to { opacity: 1; } }
+}
+
+/* Classroom, grade/points and scan tools: legible materials, not all-glass content. */
+html[data-teacher-workspace] :is(.classroom-main,.classroom-row,.pt-section,.scan-new,.scan-tools),
+html[data-student-practice] :is(.classroom-main,.pt-section,.scan-new,.scan-tools),
+:is(.classroom-app,.points-app,.scan-app) :is(.classroom-main,.pt-section,.scan-new,.scan-tools,.scan-sheet) {
+  background: var(--if-fill);
+  border-color: var(--if-line);
+  border-radius: 17px;
+  color: var(--if-label);
+}
+.classroom-app :is(.classroom-page,.classroom-layout,.classroom-list,.classroom-main,.classroom-controls) { min-inline-size: 0; }
+.classroom-app .classroom-row {
+  border-color: var(--if-line);
+  border-radius: 14px;
+}
+.classroom-app :is(.classroom-history,.classroom-extra,.classroom-paper-section,.classroom-preview-roster) {
+  border-color: var(--if-line);
+}
+.classroom-app :is(.classroom-history,.classroom-extra) summary {
+  color: var(--if-blue);
+  min-block-size: 44px;
+}
+.classroom-app .classroom-statistics>p { background: var(--if-blue-fill); color: var(--if-label); }
+.classroom-app :is(.classroom-late,.classroom-paper-instruction,.classroom-paper-item-number) {
+  color: var(--if-muted);
+}
+.points-app { color: var(--if-label); }
+.points-app :is(.pt-rule,.pt-reward,.pt-redemption,.pt-ledger-row,.pt-board li,.pt-adjustment-row) {
+  border-color: var(--if-line);
+}
+.points-app :is(.pt-wallet>div,.pt-simple-reward,.pt-condition,.pt-receipt,.pt-preview,.pt-rank,.pt-state) {
+  background: var(--if-surface);
+  color: var(--if-label);
+  border-color: var(--if-line);
+  border-radius: 13px;
+}
+.points-app .pt-wallet dd {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.035em;
+}
+.points-app :is(.pt-wallet dt,.pt-adjustment-note) { color: var(--if-muted); }
+.points-app :is(.pt-number,.pt-message,.pt-positive) { color: var(--if-good); }
+.points-app :is(.pt-message.is-error,.pt-negative) { color: var(--if-bad); }
+.points-app :is(.pt-warning,.pt-redemption[data-redemption-status=funds_review_required]) {
+  color: var(--if-warn);
+  background: var(--if-warn-fill);
+  border-color: var(--if-line);
+  border-radius: 13px;
+}
+.points-app .pt-tabs button[aria-pressed=true],
+.scan-app .scan-pages button[aria-pressed=true] {
+  background: var(--if-action);
+  border-color: var(--if-action);
+  color: var(--ios-on-tint, #fff);
+}
+.scan-app .scan-tools { padding: 16px; border: 1px solid var(--if-line); }
+.scan-app :is(.scan-coordinates,.scan-list-row,.scan-review-item) { border-color: var(--if-line); }
+.scan-app .scan-canvas {
+  background: var(--if-surface);
+  border: 1px solid var(--if-line);
+  border-radius: 14px;
+}
+.scan-app .scan-original { color: var(--if-blue); }
+.scan-app .scan-note { color: var(--if-muted); }
+.scan-app .scan-message { color: var(--if-good); }
+.scan-app .scan-message.scan-error,.scan-app .scan-error { color: var(--if-bad); }
+.scan-app .scan-warning {
+  color: var(--if-warn);
+  background: var(--if-warn-fill);
+  border-color: var(--if-warn);
+  border-radius: 12px;
+}
+.scan-app .scan-canvas>svg:focus-visible { outline: 2px solid var(--if-blue); outline-offset: -2px; }
+.scan-app .scan-upload progress { border-radius: 999px; }
+.scan-region-answer { stroke: #168451; }
+.scan-region-question { stroke: #1769d1; }
+/* Selected dark border stays readable over the source image. */
+.scan-region-selection { stroke: #25344d; }
+
+/* Knowledge graph and atlas keep their own semantic artwork. */
+.km-app { color: var(--if-label); }
+.km-app .km-source {
+  color: var(--if-label);
+  background: var(--if-blue-fill);
+  border-inline-start-color: var(--if-blue);
+  border-radius: 12px;
+}
+.km-app :is(.km-map,.km-detail) {
+  padding: clamp(11px, 1.5vw, 18px);
+  background: var(--if-fill);
+  border: 1px solid var(--if-line);
+  border-radius: var(--if-radius);
+}
+.km-app :is(.km-rule,.km-student-row,.km-form,.km-knowledge-summary thead) {
+  background: var(--if-surface);
+  color: var(--if-label);
+}
+.km-app :is(.km-checks,.km-evidence,.km-history,.km-type-row,.km-knowledge-summary th,.km-knowledge-summary td) {
+  border-color: var(--if-line);
+}
+.km-app :is(.km-map-help,.km-student-row span) { color: var(--if-muted); }
+.km-app :is(.km-search-results,.km-map-toolbar) button {
+  min-block-size: 44px;
+  border-color: var(--if-line);
+  border-radius: 999px;
+  background: var(--if-surface);
+  color: var(--if-blue);
+}
+.km-app :is(.km-search-results,.km-map-toolbar) button:hover { background: var(--if-blue-fill); }
+.km-app .km-state { border-radius: 999px; }
+.km-app .km-unexplored { background: var(--if-surface); color: var(--if-muted); }
+.km-app .km-practicing { background: var(--if-blue-fill); color: var(--if-blue); }
+.km-app :is(.km-independent,.km-stable_retest) { background: var(--if-good-fill); color: var(--if-good); }
+.km-app .km-needs_practice { background: var(--if-warn-fill); color: var(--if-warn); }
+.km-app .km-milestone { border-inline-start-color: var(--if-blue); }
+/* The teacher SVG skin uses fixed artwork colors; keep its plot a light diagram well. */
+.km-app .km-canvas {
+  background-color: #f8faff;
+  border: 1px solid #d9e0ef;
+  border-radius: 14px;
+}
+.student-atlas {
+  --atlas-line: var(--if-line);
+  --atlas-ink: var(--if-label);
+  --atlas-muted: var(--if-muted);
+}
+.student-atlas .atlas-stage { border-radius: clamp(15px, 2vw, 25px); }
+.student-atlas :is(.atlas-controls button,.atlas-focus-picker select,.atlas-class select) {
+  min-block-size: 44px;
+  border: 1px solid var(--if-line);
+  border-radius: 999px;
+  background: var(--if-fill);
+  color: var(--if-blue);
+}
+.student-atlas :is(.atlas-level,#atlas-next-light,.atlas-solution summary,.atlas-answer,.atlas-source-link) {
+  color: var(--if-blue);
+}
+.student-atlas :is(.atlas-copy,.atlas-map-help,.atlas-overlay-status,.atlas-focus-picker) { color: var(--if-muted); }
+.student-atlas .atlas-current-galaxy { color: var(--if-label); }
+.student-atlas .atlas-galaxy-trail .atlas-crumb {
+  min-block-size: 44px;
+  color: var(--if-blue);
+  background: var(--if-blue-fill);
+}
+.student-atlas .atlas-galaxy-trail .atlas-crumb::after { color: var(--if-muted); }
+.student-atlas .atlas-galaxy-note {
+  background: var(--if-fill);
+  border-color: var(--if-blue);
+  border-radius: 11px;
+}
+.student-atlas :is(.atlas-note-line,.atlas-node-explanation) { color: var(--if-label); }
+.student-atlas .atlas-example-page {
+  border-radius: var(--if-radius);
+  background: var(--if-fill);
+  color: var(--if-label);
+}
+.student-atlas .atlas-example-content {
+  border-radius: 17px;
+  background: var(--if-surface);
+  color: var(--if-label);
+}
+
+/* Evidence cards, related questions and export area are intentionally subordinate. */
+:is(.kc-card,.rt-card,.rt-candidate,.rt-template,.doc-controls) {
+  border-color: var(--if-line);
+  border-radius: 16px;
+  background: var(--if-fill);
+  color: var(--if-label);
+}
+:is(.kc-card .kc-point,.rt-card .rt-target,.rt-workbench .rt-origin,.doc-display) {
+  border-color: var(--if-line);
+}
+:is(.kc-card .kc-condition,.kc-card .kc-source,.rt-note,.rt-reason,.rt-gap,.doc-status,.doc-label) { color: var(--if-muted); }
+.kc-card[data-state=restricted] {
+  background: var(--if-warn-fill);
+  border-color: var(--if-warn);
+}
+:is(.kc-notice.error,.rt-note.error),
+.doc-controls:is([data-state=error],[data-state=restricted]) .doc-status { color: var(--if-bad); }
+.doc-controls .doc-actions button,
+.doc-controls select.doc-variant {
+  min-block-size: 44px;
+  border-radius: var(--if-control);
+}
+.doc-controls select.doc-variant {
+  background: var(--if-surface);
+  color: var(--if-label);
+  border-color: var(--if-line);
+}
+:is(.doc-display,.rt-card,.kc-card) summary { color: var(--if-blue); }
+
+@media (max-width: 600px) {
+  .workflow .paper-bank-toolbar { top: calc(60px + max(6px, env(safe-area-inset-top))); }
+  :is(.pr-intake-dialog,.class-remedial-dialog),
+  html[data-student-practice] .student-join-dialog {
+    position: fixed;
+    inset: auto 0 max(6px, env(safe-area-inset-bottom));
+    max-block-size: calc(100dvh - max(28px, env(safe-area-inset-top)));
+  }
+  .workflow .wf-toolbar button,
+  .workflow .wf-task-row button,
+  :is(.classroom-app,.scan-app,.points-app,.kc-card,.rt-card) button:not(.answer-file-remove) {
+    min-block-size: 44px;
+  }
+  .practice-panel .pr-question .pr-options .pr-option {
+    grid-template-columns: 31px minmax(0, 1fr) auto;
+    gap: 8px !important;
+    padding-inline: 9px;
+  }
+  .practice-panel .pr-question .pr-option-letter { min-block-size: 31px; }
+  .practice-panel :is(.pr-bank-pager,.pr-answer-topline,.pr-daily-head) {
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .practice-panel .pr-daily-head>button { white-space: normal; }
+  :is(.classroom-app,.scan-app,.points-app) :is(.classroom-layout,.scan-layout,.pt-toolbar)>* { min-inline-size: 0; }
+  .scan-app .scan-tools { padding: 12px; }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  :is(.pr-intake-dialog,.class-remedial-dialog,.student-join-dialog)::backdrop {
+    background: rgb(13 20 42 / .72);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+@media (prefers-contrast: more) {
+  :root { --if-line: var(--ios-field, #747b8e); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .practice-panel .pr-question .pr-option:active,
+  .practice-panel .pr-question .pr-option:hover { transform: none; }
+  .pr-answer[data-revealing] .pr-reveal-row { animation: none; }
+}
+@media print {
+  :is(.workflow,.practice-panel) :is(.wf-sheet,.answer-paper) { box-shadow: none; }
+}
